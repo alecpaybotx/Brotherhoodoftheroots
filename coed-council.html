@@ -84,6 +84,10 @@
     .page-eyebrow{font-size:10px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;margin-bottom:14px;display:block}
     .page-hero-content h1{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,6vw,72px);font-weight:300;color:var(--cream);line-height:1.1}
     .page-hero-content h1 em{font-style:italic;color:var(--gold)}
+    .hero-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,32px);font-weight:400;font-style:italic;color:var(--gold);margin-top:14px;line-height:1.3;max-width:16em}
+    .hero-paths{font-size:15px;font-weight:400;color:rgba(244,240,230,.94);margin-top:16px;max-width:640px;line-height:1.7}
+    .hero-paths a{color:var(--gold);text-decoration:none}
+    .hero-paths a:hover{color:var(--cream)}
     .page-body{background:var(--light)}
     .page-body .section-inner{max-width:780px}
     .page-body p{font-size:15px;color:#555;line-height:1.9;margin-bottom:22px}
@@ -121,7 +125,8 @@
     .expect{background:var(--white);text-align:center;scroll-margin-top:88px}
     .expect .section-inner{max-width:1000px}
     .expect-kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--sage);margin-bottom:14px}
-    .expect h2{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,4.4vw,52px);font-weight:400;color:var(--forest);line-height:1.15;margin-bottom:18px}
+    .expect h2{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,4.4vw,52px);font-weight:400;color:var(--forest);line-height:1.15;margin:56px 0 18px}
+    .expect h2:first-of-type{margin-top:0}
     .expect-lead{font-size:16px;color:#555;line-height:1.9;max-width:680px;margin:0 auto 48px}
     .expect-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-bottom:56px;text-align:left}
     .expect-card{background:var(--light);padding:32px 26px 28px;border-top:3px solid var(--gold)}
@@ -165,13 +170,47 @@
     .expect-practice h3{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;color:var(--forest);line-height:1.25;margin-bottom:10px}
     .expect-practice p{font-size:15px;color:#555;line-height:1.8;margin:0}
     .expect-practice-wide{grid-column:1 / -1}
+    .path-split{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px;text-align:left}
+    .path-card{background:var(--white);padding:26px 22px 22px;border-top:3px solid var(--gold)}
+    .path-card h3{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:var(--forest);margin-bottom:10px;line-height:1.2}
+    .path-card p{font-size:15px;color:#444;line-height:1.75;margin:0 0 14px}
+    .path-card a{color:var(--sage);font-weight:500;font-size:14px;letter-spacing:.04em;text-decoration:none}
+    .path-card a:hover{color:var(--forest)}
+    .for-not{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:0 0 28px;text-align:left}
+    .for-not article{padding:28px 24px}
+    .for-not .is-for{background:var(--forest)}
+    .for-not .is-not{background:var(--light);border-top:3px solid var(--gold)}
+    .for-not h3{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:500;margin-bottom:14px;line-height:1.2}
+    .for-not .is-for h3{color:var(--gold)}
+    .for-not .is-not h3{color:var(--forest)}
+    .for-not ul{list-style:none;margin:0;padding:0}
+    .for-not li{font-size:15px;line-height:1.65;padding:10px 0 10px 16px;position:relative}
+    .for-not .is-for li{color:rgba(244,240,230,.94);border-bottom:1px solid rgba(244,240,230,.14)}
+    .for-not .is-not li{color:#333;border-bottom:1px solid rgba(26,46,26,.08)}
+    .for-not li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);position:absolute;left:0;top:18px}
+    .inclusions{max-width:680px;margin:0 auto 36px;text-align:left;background:var(--light);padding:28px 28px 12px;border-top:3px solid var(--gold)}
+    .inclusions h3{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:500;color:var(--forest);margin-bottom:6px;text-align:center}
+    .inclusions .inclusions-note{text-align:center;font-size:14px;color:#555;margin:0 0 8px;line-height:1.6}
+    .inclusions ul{list-style:none;margin:0;padding:0}
+    .inclusions li{font-size:15px;color:#333;line-height:1.6;padding:10px 0 10px 18px;border-bottom:1px solid rgba(26,46,26,.08);position:relative}
+    .inclusions li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);position:absolute;left:0;top:18px}
+    .gather-block{text-align:left;max-width:680px;margin:0 auto 48px;background:var(--white);padding:28px 28px 8px;border-top:3px solid var(--gold)}
+    .gather-block h3{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:500;color:var(--forest);margin-bottom:12px;text-align:center}
+    .gather-block p{font-size:15px;color:#444;line-height:1.8;margin:0 0 14px}
+    .section-anchor{scroll-margin-top:88px}
+    .councils-strip{border-top:8px solid var(--gold)}
+    .councils-kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin-bottom:12px}
+    .councils-strip h3{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3vw,34px);font-weight:500;color:var(--forest);margin:8px 0 8px}
+    .councils-strip .councils-copy{font-size:15px;color:#444;line-height:1.8;max-width:640px;margin:0 auto 18px}
+    .join-strip p{font-size:16px;font-weight:400;color:rgba(244,240,230,.92);max-width:560px;margin:-4px auto 28px;line-height:1.7}
     @media(max-width:768px){
-      .expect-grid,.expect-days,.expect-guard,.expect-practice-grid{grid-template-columns:1fr}
+      .expect-grid,.expect-days,.expect-guard,.expect-practice-grid,.for-not,.path-split{grid-template-columns:1fr}
       .expect-practice-wide{grid-column:auto}
       .expect-lead{margin-bottom:36px}
-      .expect-card,.expect-practice{padding:26px 22px 24px}
-      .expect-consent,.expect-care{padding:28px 22px}
+      .expect-card,.expect-practice,.path-card{padding:26px 22px 24px}
+      .expect-consent,.expect-care,.for-not article,.inclusions,.gather-block{padding:28px 18px}
       .expect-days li strong{font-size:26px}
+      .hero-sub{max-width:none}
     }
 
   </style>
@@ -221,187 +260,204 @@
     <span class="breadcrumb"><a href="index.html">Home</a> / The Way of We</span>
     <span class="page-eyebrow">Brotherhood of the Roots</span>
     <h1>The Way of <em>We</em></h1>
+    <p class="hero-sub">An immersion in the art and practice of relationship.</p>
+    <p class="hero-paths"><a href="#immersion">The March immersion</a> and <a href="#councils">the recurring councils</a> are two distinct gatherings.</p>
   </div>
 </section>
 
 <section class="pathways-intro">
   <div class="section-inner">
     <div class="gold-rule" style="margin:0 0 28px 0"></div>
-    <h2>What is The Way of We</h2>
-    <p>We cannot build healthy communities without learning how to be in healthy relationship with each other. We are living in a time when genuine connection is increasingly rare. Men and women are often learning to relate through separation, projection, and protection rather than through healthy polarity, presence, honesty, and right relationship. The Way of We is an invitation to practice something different. A living prayer where men and women come together to remember that the health of our community depends on the quality of our relationships. Walk with us in this way to co-create conscious relationship, to feel, to heal, and to grow, together. There are two ways to walk with us:</p>
-    <h2 style="margin-top:40px">Why This Work Matters</h2>
-    <p>We are not meant to heal in silos. The masculine and feminine need each other to remember our interconnectedness. The Way of We is a path to practice this reclamation.</p>
-    <p><strong>The Way of We Immersion:</strong> Join us in March 2027 for a landmark gathering in the Way of We, where men and women come together to practice the art of relationship and remember what becomes possible when we live as a village. Three days of relational remembrance, guided by facilitators devoted to the liberation of the heart. Together, we cultivate our capacity for connection and practice our way back to right relationship with self, other, and all.</p>
-    <p><strong>The Way of We Councils:</strong> Our recurring co-ed gathering at Vali Soul Sanctuary in Boulder, where we tend the heart of the village. Three hour councils to deepen connection, engage the conversations that matter, and celebrate the life we are creating together.</p>
+    <h2>Two ways to walk with us</h2>
+    <p>The Way of We is one path with two gatherings. They are not the same event. The March immersion is a three-day practice. The councils are recurring three-hour gatherings. Read each one on its own terms.</p>
+    <div class="path-split">
+      <article class="path-card">
+        <h3>The Way of We Immersion</h3>
+        <p>March 5–7, 2027 at Vali Soul Sanctuary in Boulder. Men and women, single or partnered, practice the art of relationship together for three days.</p>
+        <a href="#immersion">The March immersion</a>
+      </article>
+      <article class="path-card">
+        <h3>The Way of We Councils</h3>
+        <p>Recurring three-hour co-ed gatherings at Vali Soul Sanctuary. A separate Way of We gathering is also set for December 2, 2026.</p>
+        <a href="#councils">The recurring councils</a>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="multiday-strip">
+<section class="multiday-strip section-anchor" id="immersion">
   <div class="multiday-inner">
     <div class="gold-rule"></div>
     <h2>The Way of We <em>Immersion</em></h2>
-    <p style="font-size:18px;color:var(--gold);letter-spacing:.06em;margin-bottom:28px">Friday, March 5th to Sunday, March 7th, 2027. Boulder, CO.</p>
-    <p>March 5, 6, and 7, 2027, we gather for three days at Vali Soul Sanctuary in Boulder, Colorado to enter the consciousness of the village. Across generations, we come together in circle with elders and seasoned facilitators, cultivating the capacity to belong, relate, and participate in something larger than ourselves. Join us for a gathering centered on the living practice of meaningful relationship with one another. ***Accommodations are not included. Arrive on site at 4PM. Ceremony opens at 4:30PM. Plan to have had food already and be well nourished. Container will pause at 8PM until we gather the following morning.</p>
+    <p style="font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,30px);font-style:italic;color:var(--gold);letter-spacing:0;margin-bottom:18px">An immersion in the art and practice of relationship.</p>
+    <p style="font-size:18px;color:var(--cream);letter-spacing:.04em;margin-bottom:18px">Friday, March 5 to Sunday, March 7, 2027. Boulder, Colorado.</p>
+    <p>This three-day immersion is separate from the recurring Way of We Councils. Men and women come to practice relationship, not to attend a couples retreat or a dating event. Lodging and meals are not included.</p>
     <ul class="multiday-details">
       <li><span>Friday 03/05</span><strong>4pm to 8pm</strong></li>
       <li><span>Saturday 03/06</span><strong>9am to 5pm</strong></li>
       <li><span>Sunday 03/07</span><strong>9am to 3pm</strong></li>
       <li><span>Location</span><strong>Vali Soul Sanctuary</strong></li>
-      <li><span>Seats</span><strong>40 total, 50/50 men and women</strong></li>
+      <li><span>Seats</span><strong>40 seats: 20 men and 20 women</strong></li>
       <li><span>Facilitation</span><strong>Uncle Vincent Matoska, with a woman elder to be announced</strong></li>
     </ul>
-    <p style="max-width:560px;margin:0 auto 32px;padding:18px 24px;border:1px solid var(--gold);border-radius:2px;color:var(--cream);font-size:15px;line-height:1.7">Bring a friend or partner and both of you get $50 off your ticket. Ask us for the discount code &amp; save $100 between you and your party!<br>Message Alec or Mason and ask for the friend/partner discount code!</p>
+    <p style="max-width:640px">Vali Soul Sanctuary, 6717 Valmont Rd, Boulder, CO 80301. On Friday, arrive on site at 4pm. Ceremony opens at 4:30pm. Come already fed and well nourished. The evening container pauses at 8pm until we gather the following morning.</p>
+    <p style="max-width:560px;margin:0 auto 32px;padding:18px 24px;border:1px solid var(--gold);border-radius:2px;color:var(--cream);font-size:15px;line-height:1.7">Bring a friend or partner and each person saves $50. That is $100 between the two of you. Message Alec or Mason and ask for the friend or partner discount code.</p>
     <a href="https://square.link/u/MD7L71Zy" target="_blank" class="btn btn-gold">Buy Ticket</a>
     <p class="pay-note">Payment plans available. At checkout, choose Apple&nbsp;Pay and select Klarna to split your payment over time.</p>
-    <p style="margin-top:18px;font-size:12px;color:rgba(244,240,230,.6)">Opens in a new tab to complete your purchase.</p>
-    <p style="margin-top:16px"><a href="#what-to-expect" style="color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none">What to Expect</a></p>
+    <p style="margin-top:18px;font-size:13px;font-weight:400;color:rgba(244,240,230,.82)">Opens in a new tab to complete your purchase.</p>
+    <p style="margin-top:16px"><a href="#what-to-expect" style="color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none">The immersion, in detail</a></p>
   </div>
 </section>
 
-<!--
-  TODO(Alec): Details that are not in the repo. Nothing below this comment is shown on the page.
-  - Ticket price. The Square link is live, and the friend or partner discount is $50 off each ticket, but no full price is published in the site copy.
-  - Street address for Vali Soul Sanctuary, if it should be public. Check-in copy says details are shared directly as March gets closer.
-  - Which WhatsApp thread is for immersion check-in. confirmation-way-of-we.html uses https://chat.whatsapp.com/DQKnle6gGmq2y9EfwyeAWv?mode=gi_t and the rest of the site uses https://chat.whatsapp.com/C1fdUMUD5wP9dFSeGmWYpU?mode=gi_t
-  - Whether Saturday and Sunday include meals. The site only says to arrive Friday already nourished.
-  - Any required clothing or items beyond the evergreen line: water, a journal, and layers for the weather.
-  - Confirm that people new to Brotherhood of the Roots are welcome with no prerequisite. The page sells public tickets and does not state one. Change the newcomer line if prior council experience is expected.
--->
 <section class="expect" id="what-to-expect" aria-labelledby="expect-heading">
   <div class="section-inner">
     <div class="gold-rule"></div>
     <p class="expect-kicker">The Way of We Immersion</p>
-    <h2 id="expect-heading">What to Expect</h2>
-    <p class="expect-lead">The Way of We Immersion is three days for men and women at Vali Soul Sanctuary in Boulder, Colorado, March 5 through 7, 2027. We gather to practice conscious relationship, and to remember what becomes possible when we live as a village. Here is how the time is held, and how to arrive ready.</p>
-    <div class="expect-guard">
-      <article class="expect-consent">
-        <p class="expect-label">Consent and agency</p>
-        <h3>You never have to do anything you do not want to do</h3>
-        <p>Expect to be confronted, while what is true for you is always honored. The circle can meet you directly. It does not override you. Your no is as welcome here as your yes.</p>
-      </article>
-      <article class="expect-care">
-        <p class="expect-label">Trauma-informed safety</p>
-        <h3>The space is held with care</h3>
-        <p>This gathering is held with trauma-informed care. Participation is always by choice. You decide what you take part in, and you are free to stay with what is true for you.</p>
-      </article>
-    </div>
+    <h2 id="expect-heading">The invitation</h2>
+    <p class="expect-lead">We cannot build healthy communities without learning how to be in healthy relationship with ourselves and one another. The Way of We is an invitation for men and women to come together in the living practice of conscious, embodied relationship. Through experienced guidance, shared practice, ritual, and meaningful human connection, we cultivate the awareness, tools, and capacities that help us relate with greater presence, honesty, compassion, and self-responsibility. This is an invitation not simply to experience connection, but to learn and practice ways of being that allow connection to flourish. Together, we explore what becomes possible when we meet ourselves and one another with openness, grace, goodwill, and a commitment to growth.</p>
+    <h2>Why this work matters</h2>
+    <p class="expect-lead">The quality of our relationships shapes the quality of our lives and the world we create together. Yet many of us have had few opportunities to intentionally learn and practice how to relate well, especially when differences, vulnerability, conflict, or uncertainty arise. Healthy relationship is a practice. It asks us to cultivate awareness of ourselves, take responsibility for our impact, communicate honestly, honor boundaries, and remain open to learning from one another. As men and women gather with a shared commitment to these practices, we create opportunities to deepen understanding, cultivate trust, and discover more meaningful ways of being together. Through the ways we live and relate, we participate in creating a more beautiful and connected world.</p>
     <div class="expect-practices">
-      <h3>What the days hold</h3>
-      <p class="expect-practice-lead">Inside that consent, The Way of We moves through a few kinds of work. We do them together.</p>
+      <h3>What we will practice together</h3>
+      <p class="expect-practice-lead">These are the areas of practice for the March immersion.</p>
       <div class="expect-practice-grid">
         <article class="expect-practice">
-          <h3>Psychosomatic process work</h3>
-          <p>Men and women are invited to share the wounds and traumas they carry, and to let the body take part in the healing. We experience somatic healing and move through these processes as a group, in one another's presence.</p>
+          <h3>Embodiment and nervous system awareness</h3>
+          <p>Connect with our bodies and cultivate our capacity to remain grounded.</p>
         </article>
         <article class="expect-practice">
-          <h3>Song, dance, and somatic expression</h3>
-          <p>Song, dance, and the language of the body belong in the circle. There is room to express what words alone cannot hold, and to let sound and movement carry what is moving in us.</p>
+          <h3>Emotional awareness and self-responsibility</h3>
+          <p>Recognize, tend to, and express emotions in healthy ways.</p>
         </article>
         <article class="expect-practice">
-          <h3>Breathwork</h3>
-          <p>Breathwork is part of the gathering. We use the breath to arrive in the body, to steady ourselves, and to open to the process we are in together.</p>
+          <h3>Conscious communication</h3>
+          <p>Listen, express ourselves authentically, and honor boundaries.</p>
         </article>
         <article class="expect-practice">
-          <h3>Relational work</h3>
-          <p>Relationship is the practice. We work with authentic relating: honesty between men and women, the courage to be seen, and the skill of meeting one another in real time.</p>
+          <h3>Relating through difficulty</h3>
+          <p>Practice presence, discernment, compassion, and responsiveness amid tension and differences.</p>
         </article>
-        <article class="expect-practice expect-practice-wide">
-          <h3>The village</h3>
-          <p>The Way of We is a way to live in community. These days are a practice of the village: belonging with one another, and remembering that we are not meant to heal alone.</p>
+        <article class="expect-practice">
+          <h3>Men and women learning together</h3>
+          <p>Explore relational patterns and cultivate mutual understanding.</p>
+        </article>
+        <article class="expect-practice">
+          <h3>Ritual, spirit, and community</h3>
+          <p>Deepen connection with ourselves, one another, nature, and that which is greater than ourselves.</p>
         </article>
       </div>
+      <p class="expect-practice-lead" style="margin-top:28px;margin-bottom:0">We gather not to perfect the art of relationship, but to deepen our commitment and capacity to practice it throughout our lives. Healing may emerge along the way; the central invitation is to cultivate healthier ways of relating in everyday life.</p>
     </div>
-    <div class="expect-grid">
-      <article class="expect-card">
-        <h3>Who it is for</h3>
-        <p>This circle holds forty seats, half men and half women. Uncle Vincent Matoska facilitates, with a woman elder still to be announced. Across generations, we come together with elders and seasoned facilitators.</p>
-        <p>Newcomers are welcome. If this is your first time with Brotherhood of the Roots, you can begin here.</p>
+    <h2>Who this is for, and what it is not</h2>
+    <div class="for-not">
+      <article class="is-for">
+        <h3>This is for</h3>
+        <ul>
+          <li>Men and women seeking deeper, more authentic connection with themselves and others.</li>
+          <li>People who want to stay grounded and compassionate when relationships become challenging.</li>
+          <li>People wishing to practice honest expression, receptive listening, healthy boundaries, and emotional self-responsibility.</li>
+          <li>People committed to mutual understanding, trust, goodwill, conscious living, and lifelong growth.</li>
+        </ul>
       </article>
-      <article class="expect-card">
-        <h3>What to bring and wear</h3>
-        <p>Bring water, a journal, and layers for the weather. Wear clothes you can sit in for a long circle, and move in when the work turns to song, dance, or breath.</p>
-        <p>Accommodations are not included, so arrange your own lodging.</p>
-      </article>
-      <article class="expect-card">
-        <h3>Arrival</h3>
-        <p>On Friday, March 5, arrive on site at 4pm. Ceremony opens at 4:30pm. Come already fed and well nourished. The evening container pauses at 8pm until we gather the following morning.</p>
-        <p>Check-in details for Vali Soul Sanctuary are shared with you directly as the gathering draws closer.</p>
+      <article class="is-not">
+        <h3>This is not</h3>
+        <ul>
+          <li>A couples retreat or a dating experience.</li>
+          <li>A workshop exclusively about romantic relationships.</li>
+          <li>A lecture-based relationship seminar or a substitute for psychotherapy.</li>
+        </ul>
       </article>
     </div>
-    <div class="expect-flow">
-      <h3>The shape of the three days</h3>
-      <ol class="expect-days">
-        <li>
-          <span>Friday, March 5</span>
-          <strong>4pm to 8pm</strong>
-          <p>Arrive at 4pm. Ceremony opens at 4:30pm. The container pauses at 8pm until the next morning.</p>
-        </li>
-        <li>
-          <span>Saturday, March 6</span>
-          <strong>9am to 5pm</strong>
-          <p>The gathering runs from 9am to 5pm.</p>
-        </li>
-        <li>
-          <span>Sunday, March 7</span>
-          <strong>9am to 3pm</strong>
-          <p>The gathering runs from 9am to 3pm.</p>
-        </li>
-      </ol>
-      <p class="expect-aside">These hours are for the March immersion. The Way of We Councils are the recurring three-hour gatherings at Vali Soul Sanctuary in Boulder. A separate Way of We gathering is also set for December 2, 2026.</p>
+    <p class="expect-lead">Come as you are. Whether single or partnered, experienced in personal development work or just beginning, you are welcome. Attend independently, with a friend, or with your partner.</p>
+
+    <h2>How the time may unfold</h2>
+    <p class="expect-lead">The Way of We is a space to learn through living experience. While teachings and tools will inform our time together, the heart of this immersion is practice. Our time may include individual reflection, partner exercises, triads, small-group experiences, men's and women's circles, full-group practices, movement, and individual and collective ritual. Through these experiences we explore how to meet ourselves and one another with greater awareness, authenticity, grace, and care.</p>
+
+    <div class="expect-guard" style="grid-template-columns:1fr">
+      <article class="expect-consent">
+        <p class="expect-label">Consent and agency</p>
+        <h3>Your no is as welcome here as your yes</h3>
+        <p>You are invited to stretch beyond familiar ways of relating while honoring your own boundaries. Participation is by choice: you may decline, pause, or step out of an exercise. You do not need to share more than you wish. Your no is as welcome here as your yes. Our intention is to meet one another with care, respect, and honesty.</p>
+      </article>
     </div>
+
+    <div class="gather-block">
+      <h3>The gathering</h3>
+      <p>March 5–7, 2027 at Vali Soul Sanctuary in Boulder, Colorado.</p>
+      <p>Vali Soul Sanctuary, 6717 Valmont Rd, Boulder, CO 80301.</p>
+      <p>Friday, March 5: arrive on site at 4pm. Ceremony opens at 4:30pm. Come already fed and well nourished. The evening container pauses at 8pm until we gather the following morning. Saturday, March 6: 9am to 5pm. Sunday, March 7: 9am to 3pm.</p>
+      <p>Uncle Vincent Matoska facilitates, with a woman elder to be announced.</p>
+      <p>Come fed on Friday. Bring water, a journal, layers, comfortable clothes, an altar item, and anything that helps you feel grounded. Check-in details are shared with you directly as the gathering draws closer.</p>
+    </div>
+
+    <div class="inclusions">
+      <h3>What your ticket includes</h3>
+      <p class="inclusions-note">Lodging and meals are not included. Arrange your own.</p>
+      <ul>
+        <li>A three-day, non-residential co-ed immersion</li>
+        <li>Guided experiential relational practice, teachings, and tools</li>
+        <li>Individual and collective opportunities for reflection and connection</li>
+        <li>One of 40 seats: 20 for men and 20 for women</li>
+      </ul>
+    </div>
+
     <div class="expect-register">
-      <h3>Reserve your seat</h3>
+      <h3>Reserve your seat in The Way of We Immersion</h3>
       <p class="expect-register-lead">Buy your ticket through Square. The link opens in a new tab to complete your purchase.</p>
-      <p class="expect-discount">Bring a friend or partner and both of you get $50 off your ticket. Message Alec or Mason and ask for the friend and partner discount code. That is $100 saved between you.</p>
+      <p class="expect-discount">Bring a friend or partner and each person saves $50. That is $100 between the two of you. Message Alec or Mason and ask for the friend or partner discount code.</p>
       <a href="https://square.link/u/MD7L71Zy" target="_blank" class="btn btn-gold">Buy Ticket</a>
       <p class="pay-note">Payment plans available. At checkout, choose Apple&nbsp;Pay and select Klarna to split your payment over time.</p>
     </div>
+
     <div class="expect-faq">
       <h3>Common questions</h3>
       <details>
-        <summary>Will I have to participate in everything?</summary>
-        <p>No. Expect to be confronted, while what is true for you is always honored. You never have to do anything you do not want to do. The space is held with trauma-informed care, and participation is always by choice.</p>
+        <summary>Can I attend alone or with a partner?</summary>
+        <p>Both are welcome. This is not a couples retreat.</p>
       </details>
       <details>
         <summary>Are newcomers welcome?</summary>
-        <p>Yes. Men and women are invited, including people who are finding Brotherhood of the Roots for the first time. The circle is facilitated by Uncle Vincent Matoska, with a woman elder still to be announced.</p>
+        <p>Yes. No prior participation with Brotherhood of the Roots is required. Uncle Vincent Matoska facilitates, with a woman elder to be announced.</p>
       </details>
       <details>
-        <summary>Is lodging included?</summary>
-        <p>Accommodations are not included. Arrange your own place to stay.</p>
+        <summary>Will I have to participate in everything?</summary>
+        <p>No. Participation is by choice. You may decline, pause, or step out of an exercise. Your no is as welcome here as your yes.</p>
+      </details>
+      <details>
+        <summary>Are meals or lodging included?</summary>
+        <p>No. Arrange your own meals and lodging.</p>
       </details>
       <details>
         <summary>How many seats are there?</summary>
-        <p>Forty seats, held evenly between men and women.</p>
+        <p>40 seats: 20 men and 20 women.</p>
       </details>
       <details>
-        <summary>How does the friend and partner discount work?</summary>
-        <p>Bring a friend or partner and both of you get $50 off your ticket. Message Alec or Mason and ask for the discount code.</p>
+        <summary>How does the friend or partner discount work?</summary>
+        <p>Message Alec or Mason for the code. Each person saves $50.</p>
       </details>
       <details>
-        <summary>How do I register?</summary>
-        <p>Buy your ticket on Square. <a href="https://square.link/u/MD7L71Zy" target="_blank">Open the checkout</a>. It opens in a new tab.</p>
+        <summary>What payment options are available?</summary>
+        <p>Payment plans are available. At checkout, choose Apple Pay and select Klarna to split your payment over time. <a href="https://square.link/u/MD7L71Zy" target="_blank">Open the checkout</a>. It opens in a new tab.</p>
       </details>
     </div>
   </div>
 </section>
 
-<!-- REGISTER -->
-<section class="register-strip">
-  <div class="gold-rule"></div>
-  <h2>Reserve Your Seat in the Way of We</h2>
-  <!-- PIN: once live, tie in the poster and the Actualize enrollment link here -->
-  <h3>The Way of We Gathering</h3>
-  <p>December 2, 2026</p>
-  <a href="https://app.actualize.earth/brotherhoodoftherootswayofwe?referrer=UU8M0XDRHSIJ" class="btn btn-gold">Reserve Your Seat</a>
-</section>
-
-
-
 <section class="join-strip">
   <div class="gold-rule"></div>
-  <h2>Root, Rise, and Remember with us</h2>
-  <a href="join.html" class="btn btn-gold">Get Started</a>
+  <h2>Root, Rise, and Remember together.</h2>
+  <p>Join us in the ongoing practice of living in conscious relationship.</p>
+  <a href="https://square.link/u/MD7L71Zy" target="_blank" class="btn btn-gold">Buy Ticket</a>
+</section>
+
+<section class="register-strip councils-strip section-anchor" id="councils">
+  <div class="gold-rule"></div>
+  <p class="councils-kicker">Separate from the March immersion</p>
+  <h2>The Way of We Councils</h2>
+  <p class="councils-copy">Recurring three-hour co-ed gatherings at Vali Soul Sanctuary in Boulder. These councils are not the March 5–7 immersion. The hours, the seat count, and the ticket above belong to the immersion only.</p>
+  <h3>The Way of We Gathering</h3>
+  <p class="councils-copy">December 2, 2026. This date is its own gathering.</p>
+  <a href="https://app.actualize.earth/brotherhoodoftherootswayofwe?referrer=UU8M0XDRHSIJ" class="btn btn-gold">Reserve your seat</a>
 </section>
 <footer>
   <div class="footer-inner">
