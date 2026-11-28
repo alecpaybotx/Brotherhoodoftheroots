@@ -161,6 +161,31 @@
     .register-details li strong{font-size:15px;font-weight:400;color:var(--body)}
     .pay-note{max-width:34em;margin:18px auto 0;font-size:13px;font-weight:300;line-height:1.7;color:#555;text-wrap:balance}
     @media(max-width:768px){.register-strip{padding:64px 24px}.register-details{gap:24px}}
+
+    .develop-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px}
+    .develop-card{background:rgba(255,255,255,.04);border-top:3px solid var(--gold);padding:26px 22px}
+    .develop-card h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--gold);margin-bottom:10px;line-height:1.25}
+    .content-section.dark .develop-card p{font-size:15px;font-weight:400;color:rgba(244,240,230,.94);line-height:1.75;margin:0;max-width:none}
+    .train-faq a{color:var(--sage);font-weight:500}
+    .include-box{max-width:680px;margin:8px auto 32px;text-align:left;background:var(--white);padding:28px 28px 16px;border-top:3px solid var(--gold)}
+    .include-box h3{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:500;color:var(--forest);margin-bottom:12px;text-align:center}
+    .include-box ul{list-style:none;margin:0;padding:0}
+    .include-box li{font-size:15px;color:#333;line-height:1.6;padding:10px 0 10px 18px;border-bottom:1px solid rgba(26,46,26,.08);position:relative}
+    .include-box li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);position:absolute;left:0;top:18px}
+    .gather-note{font-size:15px;color:#444;line-height:1.75;margin:16px 0 0}
+    .train-faq{max-width:720px;margin:28px auto 0;text-align:left}
+    .train-faq h2{text-align:center}
+    .train-faq details{border-bottom:1px solid rgba(26,46,26,.12);padding:16px 0}
+    .train-faq summary{cursor:pointer;font-size:16px;font-weight:500;color:var(--forest);line-height:1.45;list-style:none;display:block;position:relative;padding-right:28px}
+    .train-faq summary::-webkit-details-marker{display:none}
+    .train-faq summary::after{content:"+";color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:24px;line-height:1;position:absolute;right:0;top:0}
+    .train-faq details[open] summary::after{content:"\2013"}
+    .train-faq details p{font-size:15px;color:#444;line-height:1.75;margin:12px 0 4px;max-width:none}
+    .who-note{max-width:720px;margin:28px 0 0;font-size:15px;color:#444;line-height:1.8}
+    @media(max-width:900px){
+      .develop-grid{grid-template-columns:1fr}
+      .include-box{padding:24px 18px 12px}
+    }
 </style>
 </head>
 <body>
@@ -228,8 +253,9 @@
     </div>
     <div class="uncle-text">
       <div class="gold-rule"></div>
-      <h2>Advanced Facilitation Training<br/><em>for Men Leading Transformational Spaces</em></h2>
-      <p>Whether you are a seasoned facilitator or just beginning your path as a leader, this training develops the capacity to create spaces where people can safely meet the deeper layers of their internal landscape. This is an experiential training ground with hands on practice in processing, real time facilitation, and direct feedback within the group. You will have the opportunity to practice, receive, refine, and build the embodied skills required to facilitate with greater depth and discernment. Learn alongside Vince Chafin, a master facilitator whose embodied knowledge has been forged through decades of practice, offering a rare opportunity to learn from the depth, discernment, and presence that come with years of dedicated work.</p>
+      <h2>The art and embodiment of<br/><em>facilitation &amp; leadership</em></h2>
+      <p>An immersive training for men who lead, feel called to lead, or desire to deepen the way they show up as leaders in their lives. Whether you are a seasoned facilitator, an emerging leader, or a man committed to personal growth and meaningful service, this training offers an opportunity to develop both practical skills and embodied qualities of effective leadership. Through experienced guidance, hands-on practice, self-exploration, and direct feedback, we cultivate presence, discernment, emotional intelligence, and the relational capacities that support trustworthy facilitation.</p>
+      <p>Vince "Matoska" Chafin brings decades of dedicated facilitation practice. Learn alongside him and the BOTR founders, with opportunities to observe, practice, receive feedback, and refine your approach.</p>
     </div>
   </div>
 </section>
@@ -239,8 +265,7 @@
   <div class="content-inner">
     <div class="gold-rule"></div>
     <h2>Why this training matters</h2>
-    <p>Many claim the titles of leader or facilitator without actually having the training to be informed and equipped to work with deep trauma, conflict dynamics, and individual defense mechanisms. This initiatory experience gives men the wisdom, processes, and embodied awareness to be with human wounding at depth. Gain the ethical facilitation skills and confidence to create spaces of depth, integrity, and emotional attunement.</p>
-    <p>In transformational spaces, the quality of your presence matters just as much, if not more, than your methods. Effective leaders know how to stay grounded under pressure, attune to what is needed, and respond to what is actually happening in the space rather than forcing an agenda. This training gives you the strong spine and wise heart required for heart led leadership.</p>
+    <p>Leadership is both a responsibility and an opportunity to be of service. The ways we show up influence the people, relationships, and communities around us. Effective facilitation requires more than knowing what to do. It requires cultivating the capacity to remain present in uncertainty, grounded under pressure, attuned to others, and responsive to what is unfolding in the moment. As we cultivate self-awareness, self-responsibility, discernment, compassion, and integrity, we become better equipped to serve others and contribute to healthier families and communities. This is the cultivation of the strong spine and wise heart required for heart-led leadership.</p>
   </div>
 </section>
 
@@ -251,12 +276,32 @@
   <div class="content-inner">
     <div class="gold-rule"></div>
     <h2>What you will develop</h2>
-    <ul class="efx-list">
-      <li><div><strong style="color:var(--gold);display:block;margin-bottom:4px">Embodied Facilitation Skills</strong>Learn how to guide process while staying grounded, connected, and responsive in real time.</div></li>
-      <li><div><strong style="color:var(--gold);display:block;margin-bottom:4px">Ethics and Self-Awareness</strong>Explore your triggers, ego, bias, and unintegrated shadow patterns so you can lead with greater integrity.</div></li>
-      <li><div><strong style="color:var(--gold);display:block;margin-bottom:4px">Safety and Containment</strong>Understand ethical responsibility while expanding the capacity for physical, emotional, mental, and spiritual safety in group environments.</div></li>
-      <li><div><strong style="color:var(--gold);display:block;margin-bottom:4px">Leadership Presence</strong>Cultivate the balance of strength, compassion, clarity, and wisdom needed to hold transformational space with depth and credibility.</div></li>
-    </ul>
+    <div class="develop-grid">
+      <article class="develop-card">
+        <h3>Practical facilitation skills</h3>
+        <p>Develop tools for guiding individual and group processes, navigating group dynamics, and responding to what emerges in real time.</p>
+      </article>
+      <article class="develop-card">
+        <h3>Embodied presence and nervous system regulation</h3>
+        <p>Cultivate the ability to remain grounded, connected, and responsive amid uncertainty, emotional intensity, and interpersonal tension.</p>
+      </article>
+      <article class="develop-card">
+        <h3>Ethics and self-awareness</h3>
+        <p>Explore triggers, biases, blind spots, and relational patterns to lead with greater self-responsibility and integrity.</p>
+      </article>
+      <article class="develop-card">
+        <h3>Relational and emotional intelligence</h3>
+        <p>Deepen the capacity to listen, attune, communicate, and meet others with compassion and clarity.</p>
+      </article>
+      <article class="develop-card">
+        <h3>Safety, boundaries, and discernment</h3>
+        <p>Develop trauma-informed awareness, respect for individual agency, and discernment about the responsibilities and limits of a facilitator.</p>
+      </article>
+      <article class="develop-card">
+        <h3>Heart-led leadership</h3>
+        <p>Cultivate strength, humility, courage, compassion, and wisdom in service of others.</p>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -264,15 +309,8 @@
 <section class="content-section light">
   <div class="content-inner">
     <div class="gold-rule"></div>
-    <h2>What You Leave With</h2>
-    <p>After completing this training, you will leave with:</p>
-    <ul class="efx-list">
-      <li>Experiential wisdom in processing and the capacity to guide these processes responsibly through a trauma trained lens.</li>
-      <li>Confidence to hold frame during emotionally charged moments, without losing presence, clarity, or leadership.</li>
-      <li>Embodied emotional intelligence and a refined capacity to attune to individuals, groups, and the dynamics unfolding between them.</li>
-      <li>Practical tools for trust, accountability, and integration that support deeper relational work and lasting transformation.</li>
-      <li>Stronger boundaries and clearer discernment to maintain healthy hierarchy, relational integrity, and appropriate responsibility between facilitator and participant.</li>
-    </ul>
+    <h2>What you'll carry forward</h2>
+    <p>The work doesn't end when our time together concludes. The tools, awareness, and practices cultivated throughout this training are intended to support how you live, lead, and relate long after we gather. Whether you are facilitating a circle, navigating a difficult conversation, supporting someone through a challenging moment, leading a team, or showing up for your family, these capacities can help you meet life with greater presence, clarity, and care. Digital learning materials, connection with fellow participants, and post-training integration support help you bring what you learn into practice.</p>
   </div>
 </section>
 
@@ -280,29 +318,28 @@
 <section class="content-section white">
   <div class="content-inner">
     <div class="gold-rule"></div>
-    <h2>Who this is for</h2>
+    <h2>Who this is for, and what it is not</h2>
+    <p>This training is for men, at every level of experience.</p>
     <div class="who-grid">
       <div class="who-card for">
-        <h3>Men's Work Facilitation Training is for people who are:</h3>
+        <h3>This is for</h3>
         <ul>
-          <li>Called to lead or facilitate men's or women's work</li>
-          <li>Ready to deepen emotional intelligence</li>
-          <li>Wanting practical leadership development</li>
-          <li>Committed to integrity, accountability, and growth</li>
-          <li>Seeking to serve others skillfully, safely, and effectively</li>
+          <li>Men who facilitate men's groups, retreats, workshops, or other transformational spaces and want to deepen their craft.</li>
+          <li>Men who feel called to facilitate or lead and want to develop skills, experience, and confidence.</li>
+          <li>Men who want to lead with greater presence in their families, relationships, workplaces, and communities.</li>
+          <li>Men committed to emotional intelligence, self-responsibility, integrity, lifelong growth, and service.</li>
         </ul>
-        <p style="margin-top:20px;font-size:13px;color:rgba(244,240,230,.6);line-height:1.7">Especially well-suited for facilitators, coaches, practitioners, circle leaders, and emerging leaders who want to expand their capacity and credibility.</p>
       </div>
       <div class="who-card not">
-        <h3>Men's Work Facilitation Training is not for people who:</h3>
+        <h3>This is not</h3>
         <ul>
-          <li>Want shortcuts, performance, or surface-level tools</li>
-          <li>Are unwilling to examine their own patterns and impact</li>
-          <li>Are looking for theory without self-examination</li>
+          <li>A conventional men's retreat focused primarily on personal healing.</li>
+          <li>A collection of techniques divorced from self-examination.</li>
+          <li>A lecture-only training or a shortcut to mastery or professional qualification.</li>
         </ul>
-        <p style="margin-top:20px;font-size:13px;color:#777;line-height:1.7">Men's Work Facilitation Training is for people who understand that real facilitation starts with who you are, not just what you know.</p>
       </div>
     </div>
+    <p class="who-note">You do not need a formal leadership title to recognize the importance of how you show up. Facilitation begins with who you are, not just what you know.</p>
   </div>
 </section>
 
@@ -310,22 +347,8 @@
 <section class="content-section dark">
   <div class="content-inner">
     <div class="gold-rule"></div>
-    <h2>The experience</h2>
-    <p>Men's Work Facilitation Training is designed to be both rigorous and spacious. You will be invited to step into a learning environment that values precision, honesty, depth, and care.</p>
-    <p>Rather than teaching from theory alone, the training is structured to help you integrate through experience, reflection, and practice. That is what allows learning to move from concept into embodied skill.</p>
-    <p>You will be supported to develop not only your methods, but also the inner qualities that make your facilitation trustworthy.</p>
-  </div>
-</section>
-
-<!-- THE INVITATION -->
-<section class="invitation">
-  <div class="invitation-bg" style="background-image:url('images/the-holder-3.png')"></div>
-  <div class="invitation-overlay"></div>
-  <div class="inner">
-    <div class="gold-rule-center"></div>
-    <h2>Step beyond technique.<br/><em>Facilitate from presence.</em></h2>
-    <p style="margin-top:20px">Learn to facilitate from presence, ethics, and embodied wisdom.</p>
-    <p>Become the kind of person others trust in moments that truly matter.</p>
+    <h2>The immersive experience</h2>
+    <p>Over three days together at Sol Ridge Sanctuary, we enter an immersive learning environment that values depth, curiosity, honesty, rigor, and care. Through teachings, experiential learning, hands-on facilitation practice, direct feedback, and reflection, you will have opportunities to learn from experienced guidance, one another, and your own lived experience. We work with both the art of facilitating others and the practice of cultivating ourselves, moving beyond intellectual understanding into embodied skill.</p>
   </div>
 </section>
 
@@ -336,10 +359,49 @@
   <ul class="register-details">
     <li><span>Dates</span><strong>February 26&ndash;28, 2027</strong></li>
     <li><span>Location</span><strong>Sol Ridge, Sedalia, CO</strong></li>
-    <li><span>Investment</span><strong>$1,399.00</strong></li>
+    <li><span>Investment</span><strong>$1,399</strong></li>
   </ul>
+  <div class="include-box">
+    <h3>Your investment, $1,399</h3>
+    <ul>
+      <li>Three days of immersive training with Vince and the BOTR founders</li>
+      <li>Hands-on practice and direct feedback</li>
+      <li>On-site accommodations, beds and blankets</li>
+      <li>Organic, consciously sourced meals</li>
+      <li>Digital PDF learning materials</li>
+      <li>A preparatory group Zoom call about 30 days prior</li>
+      <li>A post-training integration Zoom call</li>
+    </ul>
+    <p class="gather-note">Sol Ridge Sanctuary, 676 N State Hwy 67, Sedalia, CO 80135. Beds and blankets are provided; bring a pillow if you prefer. No Wi-Fi is available; special circumstances may be arranged.</p>
+  </div>
   <a href="https://square.link/u/ZxTUA38l" target="_blank" class="btn btn-gold">Register and Pay</a>
   <p class="pay-note">Payment plans available. At checkout, choose Apple&nbsp;Pay and select Klarna to split your payment over time.</p>
+  <div class="train-faq">
+    <h2>Common questions</h2>
+    <details>
+      <summary>What is included in my investment?</summary>
+      <p>Training with Vince and the BOTR founders, lodging with beds and blankets, meals, digital PDF materials, a preparation Zoom about 30 days prior, and a post-training integration Zoom.</p>
+    </details>
+    <details>
+      <summary>Are payment plans available?</summary>
+      <p>Yes. At checkout, choose Apple Pay and select Klarna to split your payment over time.</p>
+    </details>
+    <details>
+      <summary>Who can I contact about accessibility or dietary needs?</summary>
+      <p>Email <a href="mailto:brotherhoodoftheroots@gmail.com">brotherhoodoftheroots@gmail.com</a>.</p>
+    </details>
+  </div>
+</section>
+
+<!-- THE INVITATION -->
+<section class="invitation">
+  <div class="invitation-bg" style="background-image:url('images/the-holder-3.png')"></div>
+  <div class="invitation-overlay"></div>
+  <div class="inner">
+    <div class="gold-rule-center"></div>
+    <h2>Step beyond technique.<br/><em>Facilitate from presence.</em></h2>
+    <p style="margin-top:20px">Join us in the ongoing practice of living, leading, and serving with integrity.</p>
+  </div>
 </section>
 
 <!-- JOIN STRIP -->
