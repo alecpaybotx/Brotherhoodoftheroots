@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brotherhood of the Roots//Welcome Email//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Men's Work Facilitation Training
+X-WR-TIMEZONE:America/Denver
+BEGIN:VTIMEZONE
+TZID:America/Denver
+X-LIC-LOCATION:America/Denver
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:mwft-20270226T090000@brotherhoodoftheroots.com
+DTSTAMP:20261129T193834Z
+DTSTART;TZID=America/Denver:20270226T090000
+DTEND;TZID=America/Denver:20270226T150000
+SUMMARY:Men's Work Facilitation Training (Friday)
+LOCATION:Sol Ridge Sanctuary\, 676 N State Hwy 67\, Sedalia\, CO 80135
+DESCRIPTION:Friday\, February 26\, 2027. 9:00 AM to 3:00 PM MST.\n\nMen's W
+ ork Facilitation Training with Vince Chafin and the Brotherhood of the Roo
+ ts founders.\nAccommodations and meals are included at Sol Ridge Sanctuary
+ .\nQuestions: Brotherhoodoftheroots@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+UID:mwft-20270227T090000@brotherhoodoftheroots.com
+DTSTAMP:20261129T193834Z
+DTSTART;TZID=America/Denver:20270227T090000
+DTEND;TZID=America/Denver:20270227T150000
+SUMMARY:Men's Work Facilitation Training (Saturday)
+LOCATION:Sol Ridge Sanctuary\, 676 N State Hwy 67\, Sedalia\, CO 80135
+DESCRIPTION:Saturday\, February 27\, 2027. 9:00 AM to 3:00 PM MST.\n\nMen's
+  Work Facilitation Training with Vince Chafin and the Brotherhood of the R
+ oots founders.\nAccommodations and meals are included at Sol Ridge Sanctua
+ ry.\nQuestions: Brotherhoodoftheroots@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+UID:mwft-20270228T090000@brotherhoodoftheroots.com
+DTSTAMP:20261129T193834Z
+DTSTART;TZID=America/Denver:20270228T090000
+DTEND;TZID=America/Denver:20270228T150000
+SUMMARY:Men's Work Facilitation Training (Sunday)
+LOCATION:Sol Ridge Sanctuary\, 676 N State Hwy 67\, Sedalia\, CO 80135
+DESCRIPTION:Sunday\, February 28\, 2027. 9:00 AM to 3:00 PM MST.\n\nMen's W
+ ork Facilitation Training with Vince Chafin and the Brotherhood of the Roo
+ ts founders.\nAccommodations and meals are included at Sol Ridge Sanctuary
+ .\nQuestions: Brotherhoodoftheroots@gmail.com
+END:VEVENT
+END:VCALENDAR
