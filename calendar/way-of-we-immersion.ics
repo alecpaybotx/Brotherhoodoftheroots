@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brotherhood of the Roots//Welcome Email//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Way of We Immersion
+X-WR-TIMEZONE:America/Denver
+BEGIN:VTIMEZONE
+TZID:America/Denver
+X-LIC-LOCATION:America/Denver
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:wow-20270305T160000@brotherhoodoftheroots.com
+DTSTAMP:20261129T193834Z
+DTSTART;TZID=America/Denver:20270305T160000
+DTEND;TZID=America/Denver:20270305T203000
+SUMMARY:The Way of We Immersion (Friday)
+LOCATION:Vali Soul Sanctuary\, 6717 Valmont Rd\, Boulder\, CO 80301
+DESCRIPTION:Friday. Arrive at 4:00 PM. Container opens at 4:30 PM and runs 
+ until 8:30 PM.\n\nThe Way of We Immersion with Brotherhood of the Roots.\n
+ No accommodations or meals are provided. Please arrange your own place to 
+ stay.\nQuestions: Brotherhoodoftheroots@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wow-20270306T084000@brotherhoodoftheroots.com
+DTSTAMP:20261129T193834Z
+DTSTART;TZID=America/Denver:20270306T084000
+DTEND;TZID=America/Denver:20270306T170000
+SUMMARY:The Way of We Immersion (Saturday)
+LOCATION:Vali Soul Sanctuary\, 6717 Valmont Rd\, Boulder\, CO 80301
+DESCRIPTION:Saturday. Arrive at 8:40 AM. Container opens at 9:00 AM and run
+ s until 5:00 PM.\n\nThe Way of We Immersion with Brotherhood of the Roots.
+ \nNo accommodations or meals are provided. Please arrange your own place t
+ o stay.\nQuestions: Brotherhoodoftheroots@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wow-20270307T084000@brotherhoodoftheroots.com
+DTSTAMP:20261129T193834Z
+DTSTART;TZID=America/Denver:20270307T084000
+DTEND;TZID=America/Denver:20270307T150000
+SUMMARY:The Way of We Immersion (Sunday)
+LOCATION:Vali Soul Sanctuary\, 6717 Valmont Rd\, Boulder\, CO 80301
+DESCRIPTION:Sunday. Arrive at 8:40 AM. Container opens at 9:00 AM and runs 
+ until 3:00 PM.\n\nThe Way of We Immersion with Brotherhood of the Roots.\n
+ No accommodations or meals are provided. Please arrange your own place to 
+ stay.\nQuestions: Brotherhoodoftheroots@gmail.com
+END:VEVENT
+END:VCALENDAR
