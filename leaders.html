@@ -18,6 +18,10 @@
   <meta name="twitter:title" content="The Leaders | Brotherhood of the Roots"/>
   <meta name="twitter:description" content="Each brings a different lineage of study and lived experience to the work, united in service to remembrance, responsibility, and legacy."/>
   <meta name="twitter:image" content="https://brotherhoodoftheroots.com/images/og-default.jpg"/>
+  <link rel="canonical" href="https://brotherhoodoftheroots.com/leaders.html"/>
+  <link rel="icon" href="/favicon.ico" sizes="any"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
   <style>
 
@@ -25,11 +29,12 @@
     :root{--forest:#1a2e1a;--moss:#2d4a2d;--sage:#4a6741;--gold:#c9a84c;--cream:#f4f0e6;--white:#ffffff;--body:#2a2a2a;--light:#f8f6f1}
     html{scroll-behavior:smooth}
     body{font-family:'Jost',sans-serif;font-weight:300;color:var(--body);background:var(--white);line-height:1.7}
+    picture{display:contents}
     nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 48px;height:72px;background:rgba(255,255,255,0.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,0.06)}
     .nav-brand{display:flex;align-items:center;gap:12px;text-decoration:none}
     .nav-brand img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid rgba(201,168,76,0.4)}
     .nav-brand span{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:600;letter-spacing:.04em;color:var(--forest)}
-    .nav-links{display:flex;align-items:center;gap:34px;list-style:none}
+    .nav-links{display:flex;align-items:center;gap:18px;list-style:none}
     .nav-links a{font-size:13px;font-weight:400;letter-spacing:.08em;color:var(--body);text-decoration:none;transition:color .2s}
     .nav-links a:hover{color:var(--sage)}
     .nav-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;background:none;border:none;cursor:pointer;padding:8px;width:36px;height:36px}
@@ -69,6 +74,12 @@
     .yt-link svg{width:15px;height:15px;display:block;fill:currentColor;flex:none}
     @media(max-width:768px){.social-links{justify-content:center}}
 
+    @media(max-width:1280px){
+      nav{padding:0 20px}
+      .nav-links{gap:12px}
+      .nav-links a{font-size:12px;letter-spacing:.05em}
+      .nav-brand span{font-size:15px}
+    }
     @media(max-width:768px){
       nav{padding:0 20px}
       .nav-toggle{display:flex}
@@ -114,15 +125,16 @@
 </head>
 <body><nav>
   <a href="index.html" class="nav-brand">
-    <img src="images/index-1.png" alt="Brotherhood of the Roots"/>
+    <img src="images/index-1.png" alt="Brotherhood of the Roots" width="400" height="400"/>
     <span>Brotherhood of the Roots</span>
   </a>
   <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
   <ul class="nav-links" id="navLinks">
-    <li><a href="index.html#about">About</a></li>
+    <li><a href="about.html">About</a></li>
     <li><a href="leaders.html">Leaders</a></li>
+    <li><a href="retreats.html">Retreats</a></li>
     <li><a href="index.html#programs">Programs</a></li>
     <li><a href="current-council-series.html">Council Series</a></li>
     <li><a href="index.html#testimonials">Stories</a></li>
@@ -161,7 +173,7 @@
 <section class="leader-block">
   <div class="leader-grid">
     <div class="leader-photo-frame leader-photo">
-      <img class="leader-photo" src="images/leaders-cody.jpg" alt="Mason Mostajo"/>
+      <img class="leader-photo" src="images/leaders-cody.jpg" alt="Mason Mostajo" width="640" height="800" loading="lazy"/>
     </div>
     <div class="leader-text">
       <p class="leader-eyebrow">Co Founder</p>
@@ -177,7 +189,7 @@
 <section class="leader-block reverse">
   <div class="leader-grid">
     <div class="leader-photo-frame leader-photo">
-      <img class="leader-photo" src="images/leaders-alec.jpg" alt="Alec Vishal Rouben"/>
+      <img class="leader-photo" src="images/leaders-alec.jpg" alt="Alec Vishal Rouben" width="640" height="800" loading="lazy"/>
     </div>
     <div class="leader-text">
       <p class="leader-eyebrow">Co Founder</p>
@@ -193,7 +205,7 @@
 <section class="leader-block">
   <div class="leader-grid">
     <div class="leader-photo-frame leader-photo">
-      <img class="leader-photo" src="images/leaders-mason.jpg" alt="Cody ThunderEagle Watts"/>
+      <img class="leader-photo" src="images/leaders-mason.jpg" alt="Cody ThunderEagle Watts" width="640" height="800" loading="lazy"/>
     </div>
     <div class="leader-text">
       <p class="leader-eyebrow">Co-Owner</p>
@@ -216,15 +228,17 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <img src="images/index-1.png" alt="Brotherhood of the Roots"/>
+      <img src="images/index-1.png" alt="Brotherhood of the Roots" width="400" height="400" loading="lazy"/>
       <h3>Brotherhood of the Roots</h3>
       <p>Empowering men and women in community. Let's Root, Rise, and Remember together.</p>
     </div>
     <div class="footer-col">
       <h4>Navigate</h4>
       <ul>
-        <li><a href="index.html#programs">Programs</a></li>
+        <li><a href="about.html">About</a></li>
         <li><a href="leaders.html">Leaders</a></li>
+        <li><a href="retreats.html">Retreats</a></li>
+        <li><a href="index.html#programs">Programs</a></li>
         <li><a href="contact.html">Contact</a></li>
         <li><a href="index.html#testimonials">Success Stories</a></li>
       </ul>

@@ -2,21 +2,26 @@
 <html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home | Brotherhood of the Roots</title>
+  <title>Brotherhood of the Roots | Men's Work & Co-ed Councils in Boulder, Colorado</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Brotherhood of the Roots">
-  <meta property="og:title" content="Home | Brotherhood of the Roots">
+  <meta property="og:title" content="Brotherhood of the Roots | Men's Work & Co-ed Councils in Boulder, Colorado">
   <meta property="og:url" content="https://brotherhoodoftheroots.com/">
-  <meta property="og:description" content="BOTR is where radical ownership meets relational intimacy.">
+  <meta property="og:description" content="Men's councils, The Way of We co-ed gatherings, and facilitation training in Boulder, Colorado. Radical ownership meets relational intimacy.">
   <meta property="og:image" content="https://brotherhoodoftheroots.com/images/og-default.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
-  <meta name="description" content="BOTR is where radical ownership meets relational intimacy.">
+  <meta name="description" content="Men's councils, The Way of We co-ed gatherings, and facilitation training in Boulder, Colorado. Radical ownership meets relational intimacy.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Home | Brotherhood of the Roots">
-  <meta name="twitter:description" content="BOTR is where radical ownership meets relational intimacy.">
+  <meta name="twitter:title" content="Brotherhood of the Roots | Men's Work & Co-ed Councils in Boulder, Colorado">
+  <meta name="twitter:description" content="Men's councils, The Way of We co-ed gatherings, and facilitation training in Boulder, Colorado. Radical ownership meets relational intimacy.">
   <meta name="twitter:image" content="https://brotherhoodoftheroots.com/images/og-default.jpg">
+  <link rel="canonical" href="https://brotherhoodoftheroots.com/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <!-- TODO for the owner: paste the Google Search Console verification meta tag here after Google gives you the code. -->
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
 
@@ -24,11 +29,12 @@
     :root{--forest:#1a2e1a;--moss:#2d4a2d;--sage:#4a6741;--gold:#c9a84c;--cream:#f4f0e6;--white:#ffffff;--body:#2a2a2a;--light:#f8f6f1}
     html{scroll-behavior:smooth}
     body{font-family:'Jost',sans-serif;font-weight:300;color:var(--body);background:var(--white);line-height:1.7}
+    picture{display:contents}
     nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 48px;height:72px;background:rgba(255,255,255,0.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,0.06)}
     .nav-brand{display:flex;align-items:center;gap:12px;text-decoration:none}
     .nav-brand img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid rgba(201,168,76,0.4)}
     .nav-brand span{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:600;letter-spacing:.04em;color:var(--forest)}
-    .nav-links{display:flex;align-items:center;gap:34px;list-style:none}
+    .nav-links{display:flex;align-items:center;gap:18px;list-style:none}
     .nav-links a{font-size:13px;font-weight:400;letter-spacing:.08em;color:var(--body);text-decoration:none;transition:color .2s}
     .nav-links a:hover{color:var(--sage)}
     .nav-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;background:none;border:none;cursor:pointer;padding:8px;width:36px;height:36px}
@@ -70,6 +76,12 @@
     .yt-link svg{width:15px;height:15px;display:block;fill:currentColor;flex:none}
     @media(max-width:768px){.social-links{justify-content:center}}
 
+    @media(max-width:1280px){
+      nav{padding:0 20px}
+      .nav-links{gap:12px}
+      .nav-links a{font-size:12px;letter-spacing:.05em}
+      .nav-brand span{font-size:15px}
+    }
     @media(max-width:768px){
       nav{padding:0 20px}
       .nav-toggle{display:flex}
@@ -88,7 +100,8 @@
     .hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 25%}
     .hero-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(15,28,15,.4) 0%,rgba(15,28,15,.72) 100%)}
     .hero-content{position:relative;z-index:2;text-align:center;padding:120px 24px 60px;max-width:840px}
-    .hero-eyebrow{font-size:11px;letter-spacing:.25em;color:var(--gold);text-transform:uppercase;margin-bottom:22px}
+    .hero-eyebrow{font-size:11px;letter-spacing:.25em;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+    .hero-place{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:rgba(244,240,230,.85);margin-bottom:18px}
     .hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(46px,8vw,86px);font-weight:300;color:var(--cream);line-height:1.06;margin-bottom:10px}
     .hero h1 em{font-style:italic;color:var(--gold)}
     .hero-sub{font-size:15px;color:rgba(244,240,230,.78);max-width:540px;margin:22px auto 38px;line-height:1.85}
@@ -172,18 +185,39 @@
     }
 
   </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Brotherhood of the Roots",
+  "url": "https://brotherhoodoftheroots.com/",
+  "logo": "https://brotherhoodoftheroots.com/images/index-1.png",
+  "email": "brotherhoodoftheroots@gmail.com",
+  "sameAs": [
+    "https://www.instagram.com/brotherhoodoftheroots/",
+    "https://www.youtube.com/@BrotherhoodoftheRoots",
+    "https://www.venmo.com/u/OFTHEROOTS",
+    "https://chat.whatsapp.com/C1fdUMUD5wP9dFSeGmWYpU?mode=gi_t"
+  ],
+  "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "Colorado"
+  }
+}
+</script>
 </head>
 <body><nav>
   <a href="index.html" class="nav-brand">
-    <img src="images/index-1.png" alt="Brotherhood of the Roots">
+    <img src="images/index-1.png" alt="Brotherhood of the Roots" width="400" height="400">
     <span>Brotherhood of the Roots</span>
   </a>
   <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
   <ul class="nav-links" id="navLinks">
-    <li><a href="index.html#about">About</a></li>
+    <li><a href="about.html">About</a></li>
     <li><a href="leaders.html">Leaders</a></li>
+    <li><a href="retreats.html">Retreats</a></li>
     <li><a href="index.html#programs">Programs</a></li>
     <li><a href="current-council-series.html">Council Series</a></li>
     <li><a href="index.html#testimonials">Stories</a></li>
@@ -213,10 +247,11 @@
 })();
 </script>
 <section class="hero">
-  <div class="hero-bg" style="background-image:url('images/index-2.jpg')"></div>
+  <div class="hero-bg" style="background-image:url('images/index-2.jpg');background-image:image-set(url('images/index-2.webp') type('image/webp'), url('images/index-2.jpg') type('image/jpeg'))"></div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <p class="hero-eyebrow">Brotherhood of the Roots</p>
+    <p class="hero-place">Boulder, Colorado</p>
     <h1>Rooted in Brotherhood<br><em>Rising in Mastery</em></h1>
     <p class="hero-sub">BOTR is where radical ownership meets relational intimacy. We help build a future where families thrive, communities flourish, and our ancestors' prayers are finally answered.</p>
     <a href="join.html" class="btn btn-gold">Join Now</a>
@@ -231,7 +266,7 @@
       <a href="index.html#programs" class="btn btn-dark">Learn more</a>
     </div>
     <div class="intro-img">
-      <img src="images/img-7920-web.jpg" alt="Brotherhood gathering">
+      <img src="images/img-7920-web.jpg" alt="Two men standing together in a pine meadow" width="1200" height="800" loading="lazy">
     </div>
   </div>
 </section>
@@ -263,13 +298,13 @@
         <a href="coed-council.html" class="learn">Learn more →</a>
         <a href="coed-council.html" class="card-cover" aria-hidden="true" tabindex="-1"></a>
       </div>
-      <div class="program-card has-bg card-facilitator" style="background-image:url('images/the-holder-2.png')">
+      <div class="program-card has-bg card-facilitator" style="background-image:url('images/the-holder-2.jpg');background-image:image-set(url('images/the-holder-2.webp') type('image/webp'), url('images/the-holder-2.jpg') type('image/jpeg'))">
         <h3><a href="mens-work-facilitation-training.html">Men's Work Facilitation Training</a></h3>
         <p>The art and embodiment of facilitation and leadership. An immersive training for men who lead, feel called to lead, or want to deepen how they show up in service of others, at every level of experience.</p>
         <a href="mens-work-facilitation-training.html" class="learn">Learn more →</a>
         <a href="mens-work-facilitation-training.html" class="card-cover" aria-hidden="true" tabindex="-1"></a>
       </div>
-      <div class="program-card has-bg" style="background-image:url('coldplunge.jpg')">
+      <div class="program-card has-bg" style="background-image:url('coldplunge.jpg');background-image:image-set(url('coldplunge.webp') type('image/webp'), url('coldplunge.jpg') type('image/jpeg'))">
         <h3><a href="elemental-nature-offerings.html">Rooted Elemental Offerings</a></h3>
         <p>Our culture is deeply rooted in relationship with the natural world. We gather seasonally in the sanctuary of nature to connect with the elements, honor our relationship with the land, and meet our more than human relatives through prayer and presence.</p>
         <a href="elemental-nature-offerings.html" class="learn">Learn more →</a>
@@ -284,17 +319,17 @@
     <h2 class="programs-title">Our Leaders</h2>
     <div class="leaders-preview-grid">
       <a href="leaders.html" class="leader-preview-card">
-        <img src="images/leaders-cody.jpg" alt="Mason Mostajo">
+        <img src="images/leaders-cody.jpg" alt="Mason Mostajo" width="640" height="800" loading="lazy">
         <h3>Mason Mostajo</h3>
         <span class="role">Co Founder</span>
       </a>
       <a href="leaders.html" class="leader-preview-card">
-        <img src="images/leaders-alec.jpg" alt="Alec Vishal Rouben">
+        <img src="images/leaders-alec.jpg" alt="Alec Vishal Rouben" width="640" height="800" loading="lazy">
         <h3>Alec Vishal Rouben</h3>
         <span class="role">Co Founder</span>
       </a>
       <a href="leaders.html" class="leader-preview-card">
-        <img src="images/leaders-mason.jpg" alt="Cody ThunderEagle Watts">
+        <img src="images/leaders-mason.jpg" alt="Cody ThunderEagle Watts" width="640" height="800" loading="lazy">
         <h3>Cody ThunderEagle Watts</h3>
         <span class="role">Co-Owner</span>
       </a>
@@ -307,42 +342,42 @@
   <div class="gallery-header"><p>Our Community</p></div>
   <div class="gallery-track">
     <div class="gallery-item">
-      <img src="images/index-4.jpg" alt="Men's Council">
+      <picture><source srcset="images/index-4.webp" type="image/webp"><img src="images/index-4.jpg" alt="Men in an outdoor circle during Men's Council, hands resting on one man's shoulders" width="1311" height="875" loading="lazy"></picture>
       <a href="mens-council.html" class="gallery-link"></a>
       <div class="gallery-caption">Men's Council</div>
     </div>
     <div class="gallery-item">
-      <img src="images/index-5.jpg" alt="Sacred Ceremony">
+      <picture><source srcset="images/index-5.webp" type="image/webp"><img src="images/index-5.jpg" alt="A man kneeling with a candle on a patterned rug while others sit behind him" width="963" height="1205" loading="lazy"></picture>
       <a href="coed-council.html" class="gallery-link"></a>
       <div class="gallery-caption">Sacred Ceremony</div>
     </div>
     <div class="gallery-item">
-      <img src="images/index-6.jpg" alt="Embodiment Work">
+      <picture><source srcset="images/index-6.webp" type="image/webp"><img src="images/index-6.jpg" alt="Men moving barefoot in a wood hall during embodiment work" width="874" height="1311" loading="lazy"></picture>
       <a href="facilitation-training.html" class="gallery-link"></a>
       <div class="gallery-caption">Embodiment Work</div>
     </div>
     <div class="gallery-item">
-      <img src="images/index-7.jpg" alt="Brotherhood">
+      <picture><source srcset="images/index-7.webp" type="image/webp"><img src="images/index-7.jpg" alt="Two men smiling together, with a drum and feathers in the foreground" width="874" height="1311" loading="lazy"></picture>
       <a href="mens-council.html" class="gallery-link"></a>
       <div class="gallery-caption">Brotherhood</div>
     </div>
     <div class="gallery-item">
-      <img src="images/coed-ra-britt.jpg" alt="Co-Ed Relational Work">
+      <picture><source srcset="images/coed-ra-britt.webp" type="image/webp"><img src="images/coed-ra-britt.jpg" alt="A woman and a man in winter layers standing together outdoors in the mountains" width="1400" height="935" loading="lazy"></picture>
       <a href="coed-council.html" class="gallery-link"></a>
       <div class="gallery-caption">Co-Ed Relational Work</div>
     </div>
     <div class="gallery-item">
-      <img src="images/feather-and-sage.jpg" alt="Facilitation Training with Elders">
+      <picture><source srcset="images/feather-and-sage.webp" type="image/webp"><img src="images/feather-and-sage.jpg" alt="Feathers beside an abalone shell holding a smoldering bundle" width="1400" height="935" loading="lazy"></picture>
       <a href="mens-work-facilitation-training.html" class="gallery-link"></a>
       <div class="gallery-caption">Facilitation Training with Elders</div>
     </div>
     <div class="gallery-item">
-      <img src="images/nourishment.jpg" alt="Nourishment">
+      <picture><source srcset="images/nourishment.webp" type="image/webp"><img src="images/nourishment.jpg" alt="A woman reaching for cut fruit at an outdoor table" width="934" height="1400" loading="lazy"></picture>
       <a href="coed-council.html" class="gallery-link"></a>
       <div class="gallery-caption">Nourishment</div>
     </div>
     <div class="gallery-item">
-      <img src="images/index-2.jpg" alt="Remember">
+      <picture><source srcset="images/index-2.webp" type="image/webp"><img src="images/index-2.jpg" alt="The Brotherhood of the Roots community gathered in a wood hall beneath a hanging earth globe" width="1311" height="874" loading="lazy"></picture>
       <a href="index.html" class="gallery-link"></a>
       <div class="gallery-caption">Remember</div>
     </div>
@@ -355,12 +390,12 @@
     <h2>What our Brothers and Sisters are saying</h2>
     <div class="t-grid">
       <div class="t-card">
-        <img src="images/index-1.png" alt="Joshua Miller">
+        <img src="images/index-1.png" alt="Brotherhood of the Roots logo" width="400" height="400" loading="lazy">
         <blockquote>"Going to the Brotherhood of the Roots has been very valuable for me continuing my journey through Men's work, giving me a place to practice what I've already learned and discover more that is new. Having a place where I can be seen and bring my happiness, sadness, or anger and know that the Brotherhood can hold it, and keep it in the Circle is powerful. Trust the process and be yourself."</blockquote>
         <cite>Joshua Miller</cite>
       </div>
       <div class="t-card">
-        <img src="images/index-1.png" alt="Jacob F">
+        <img src="images/index-1.png" alt="Brotherhood of the Roots logo" width="400" height="400" loading="lazy">
         <blockquote>"I used to get nervous in groups of men. This place changed everything about how I show up."</blockquote>
         <cite>Jacob F</cite><span class="role">Project Manager</span>
       </div>
@@ -369,7 +404,7 @@
 </section>
 
 <section class="cta-section">
-  <div class="cta-bg" style="background-image:url('IMG_5617-Enhanced-NR.JPG')"></div>
+  <div class="cta-bg" style="background-image:url('IMG_5617-Enhanced-NR.JPG');background-image:image-set(url('IMG_5617-Enhanced-NR.webp') type('image/webp'), url('IMG_5617-Enhanced-NR.JPG') type('image/jpeg'))"></div>
   <div class="cta-overlay"></div>
   <div class="section-inner">
     <div class="gold-rule"></div>
@@ -382,15 +417,17 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <img src="images/index-1.png" alt="Brotherhood of the Roots">
+      <img src="images/index-1.png" alt="Brotherhood of the Roots" width="400" height="400" loading="lazy">
       <h3>Brotherhood of the Roots</h3>
       <p>Empowering men and women in community. Let's Root, Rise, and Remember together.</p>
     </div>
     <div class="footer-col">
       <h4>Navigate</h4>
       <ul>
-        <li><a href="index.html#programs">Programs</a></li>
+        <li><a href="about.html">About</a></li>
         <li><a href="leaders.html">Leaders</a></li>
+        <li><a href="retreats.html">Retreats</a></li>
+        <li><a href="index.html#programs">Programs</a></li>
         <li><a href="contact.html">Contact</a></li>
         <li><a href="index.html#testimonials">Success Stories</a></li>
       </ul>
