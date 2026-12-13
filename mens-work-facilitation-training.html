@@ -51,7 +51,7 @@
     .btn-gold:hover{background:#b8952e}
     .btn-dark{background:var(--forest);color:var(--cream)}
     .btn-dark:hover{background:var(--moss)}
-    .gold-rule{width:48px;height:2px;background:var(--gold);margin:0 0 32px 0}
+    .gold-rule{width:48px;height:2px;background:var(--gold);margin:0 0 22px 0}
     .gold-rule-center{width:48px;height:2px;background:var(--gold);margin:0 auto 32px}
     footer{background:var(--forest);padding:64px 48px;color:rgba(244,240,230,.6)}
     .footer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px}
@@ -105,38 +105,47 @@
     .hero h1 em{font-style:italic;color:var(--gold)}
     .hero-tagline{font-size:16px;color:rgba(244,240,230,.72);margin-top:20px;max-width:560px;line-height:1.8;font-weight:300}
 
-    /* UNCLE INTRO */
-    .uncle-intro{background:var(--white);padding:100px 64px}
-    .uncle-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1.6fr;gap:72px;align-items:start}
-    .uncle-photos{display:flex;flex-direction:column;gap:12px}
-    .uncle-photo-main{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;display:block}
-    .uncle-photo-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-    .uncle-photo-row img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center top;display:block}
-    .uncle-text h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.5vw,44px);font-weight:400;color:var(--forest);line-height:1.2;margin-bottom:20px}
+    /* UNCLE INTRO
+       picture{display:contents} (shared site rule) lets <source> steal a grid
+       cell, which stacked the two secondary photos in a narrow right-hand
+       strip. These rules put the pictures back in the layout. */
+    .uncle-intro{background:var(--white);padding:64px 48px 48px}
+    .uncle-grid{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(240px,5fr) minmax(0,7fr);gap:28px 52px;align-items:start}
+    .uncle-photos{display:contents}
+    .uncle-intro picture{display:block;min-width:0}
+    .uncle-photos > picture{grid-column:1;grid-row:1}
+    .uncle-photo-main{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;display:block}
+    .uncle-photo-row{grid-column:1 / -1;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:16px;min-width:0}
+    .uncle-photo-row picture{min-width:0}
+    .uncle-photo-row img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center center;display:block}
+    .uncle-photo-row picture:first-child img{object-position:center 22%}
+    .uncle-text{grid-column:2;grid-row:1;min-width:0;align-self:center}
+    .uncle-text h2{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,3.5vw,48px);font-weight:400;color:var(--forest);line-height:1.15;margin-bottom:18px}
     .uncle-text h2 em{font-style:italic;color:var(--sage)}
-    .uncle-text p{font-size:15px;color:#555;line-height:1.9;margin-bottom:18px}
+    .uncle-text p{font-size:18px;font-weight:400;color:#3a3a3a;line-height:1.7;margin-bottom:16px;max-width:62ch}
+    .uncle-text p:last-child{margin-bottom:0}
 
     /* SECTIONS */
-    .content-section{padding:80px 64px}
+    .content-section{padding:56px 48px}
     .content-section.dark{background:var(--forest)}
     .content-section.light{background:var(--light)}
     .content-section.white{background:var(--white)}
-    .content-inner{max-width:1100px;margin:0 auto}
-    .content-inner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3vw,40px);font-weight:400;color:var(--forest);margin-bottom:24px;line-height:1.2}
+    .content-inner{max-width:1160px;margin:0 auto}
+    .content-inner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,42px);font-weight:400;color:var(--forest);margin-bottom:18px;line-height:1.2}
     .content-section.dark .content-inner h2{color:var(--cream)}
-    .content-inner p{font-size:15px;color:#555;line-height:1.9;margin-bottom:18px;max-width:780px}
-    .content-section.dark .content-inner p{color:rgba(244,240,230,.72)}
+    .content-inner p{font-size:18px;font-weight:400;color:#3a3a3a;line-height:1.7;margin-bottom:16px;max-width:68ch}
+    .content-section.dark .content-inner p{color:rgba(244,240,230,.88)}
 
     /* WHAT MAKES IT DIFFERENT */
     .diff-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#e8e4dc;margin-top:40px}
     .diff-card{background:var(--white);padding:40px 36px;border-left:3px solid transparent;transition:border-color .2s}
     .diff-card:hover{border-left-color:var(--gold)}
     .diff-card h3{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--forest);margin-bottom:12px}
-    .diff-card p{font-size:14px;color:#666;line-height:1.8;margin:0}
+    .diff-card p{font-size:16px;color:#444;line-height:1.7;margin:0}
 
     /* BULLET LISTS */
-    .efx-list{list-style:none;margin:24px 0;padding:0;max-width:720px}
-    .efx-list li{font-size:15px;color:#555;line-height:1.8;padding:10px 0;border-bottom:1px solid rgba(0,0,0,0.06);display:flex;align-items:flex-start;gap:14px}
+    .efx-list{list-style:none;margin:24px 0;padding:0;max-width:72ch}
+    .efx-list li{font-size:17px;color:#3a3a3a;line-height:1.7;padding:10px 0;border-bottom:1px solid rgba(0,0,0,0.06);display:flex;align-items:flex-start;gap:14px}
     .content-section.dark .efx-list li{color:rgba(244,240,230,.72);border-bottom-color:rgba(255,255,255,.08)}
     .efx-list li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:8px}
 
@@ -149,36 +158,43 @@
     .who-card.for h3{color:var(--gold)}
     .who-card.not h3{color:var(--forest)}
     .who-card ul{list-style:none;padding:0}
-    .who-card ul li{font-size:14px;line-height:1.8;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.08);display:flex;gap:12px;align-items:flex-start}
-    .who-card.not ul li{border-bottom-color:rgba(0,0,0,.06);color:#555}
+    .who-card ul li{font-size:16px;line-height:1.65;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08);display:flex;gap:12px;align-items:flex-start}
+    .who-card.not ul li{border-bottom-color:rgba(0,0,0,.06);color:#3a3a3a}
     .who-card ul li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:9px}
 
     /* INVITATION STRIP */
-    .invitation{position:relative;overflow:hidden;padding:120px 64px;text-align:center}
+    .invitation{position:relative;overflow:hidden;padding:88px 48px;text-align:center}
     .invitation-bg{position:absolute;inset:0;background-size:cover;background-position:center}
     .invitation-overlay{position:absolute;inset:0;background:rgba(10,20,10,.86)}
     .invitation .inner{position:relative;z-index:2}
     .invitation h2{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,5vw,58px);font-weight:300;color:var(--cream);line-height:1.2;margin-bottom:12px}
     .invitation h2 em{font-style:italic;color:var(--gold)}
-    .invitation p{font-size:15px;color:rgba(244,240,230,.65);margin-bottom:10px;max-width:580px;margin-left:auto;margin-right:auto}
+    .invitation p{font-size:18px;color:rgba(244,240,230,.82);margin-bottom:10px;max-width:40em;margin-left:auto;margin-right:auto}
 
     /* JOIN STRIP */
-    .join-strip{background:var(--forest);text-align:center;padding:72px 48px}
+    .join-strip{background:var(--forest);text-align:center;padding:56px 48px}
     .join-strip h2{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3.5vw,38px);font-weight:300;color:var(--cream);margin-bottom:22px;font-style:italic}
 
     @media(max-width:900px){
-      .uncle-grid{grid-template-columns:1fr;gap:40px}
+      .uncle-grid{grid-template-columns:1fr;gap:28px}
+      .uncle-photos > picture{grid-column:1;grid-row:1}
+      .uncle-text{grid-column:1;grid-row:2;align-self:start}
+      .uncle-text p{font-size:16px;max-width:none}
+      .uncle-photo-row{grid-column:1;grid-row:3;gap:12px}
+      .uncle-photo-main{max-height:none}
       .diff-grid{grid-template-columns:1fr}
       .who-grid{grid-template-columns:1fr}
-      .content-section{padding:64px 24px}
-      .uncle-intro{padding:72px 24px}
+      .content-section{padding:40px 20px}
+      .content-inner p{font-size:16px}
+      .uncle-intro{padding:40px 20px 32px}
       .hero-content{padding:0 24px 60px}
-      .invitation{padding:80px 24px}
+      .invitation{padding:64px 20px}
+      .invitation p{font-size:16px}
     }
 
   
     /* REGISTER */
-    .register-strip{background:var(--light);text-align:center;padding:88px 48px}
+    .register-strip{background:var(--light);text-align:center;padding:64px 48px}
     .register-strip h2{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3.5vw,38px);font-weight:300;color:var(--forest);margin-bottom:24px}
     .register-details{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:28px 40px;list-style:none;margin:0 auto 36px;max-width:1100px}
     .register-details li{display:flex;flex-direction:column;gap:4px;flex:0 1 auto;max-width:20rem;min-width:0}
@@ -196,14 +212,14 @@
     .develop-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px}
     .develop-card{background:rgba(255,255,255,.04);border-top:3px solid var(--gold);padding:26px 22px}
     .develop-card h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--gold);margin-bottom:10px;line-height:1.25}
-    .content-section.dark .develop-card p{font-size:15px;font-weight:400;color:rgba(244,240,230,.94);line-height:1.75;margin:0;max-width:none}
+    .content-section.dark .develop-card p{font-size:16px;font-weight:400;color:rgba(244,240,230,.94);line-height:1.65;margin:0;max-width:none}
     .train-faq a{color:var(--sage);font-weight:500}
     .include-box{max-width:680px;margin:8px auto 32px;text-align:left;background:var(--white);padding:28px 28px 16px;border-top:3px solid var(--gold)}
     .include-box h3{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:500;color:var(--forest);margin-bottom:12px;text-align:center}
     .include-box ul{list-style:none;margin:0;padding:0}
-    .include-box li{font-size:15px;color:#333;line-height:1.6;padding:10px 0 10px 18px;border-bottom:1px solid rgba(26,46,26,.08);position:relative}
+    .include-box li{font-size:16px;color:#333;line-height:1.6;padding:10px 0 10px 18px;border-bottom:1px solid rgba(26,46,26,.08);position:relative}
     .include-box li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);position:absolute;left:0;top:18px}
-    .gather-note{font-size:15px;color:#444;line-height:1.75;margin:16px 0 0}
+    .gather-note{font-size:16px;color:#3a3a3a;line-height:1.7;margin:16px 0 0}
     .train-faq{max-width:720px;margin:28px auto 0;text-align:left}
     .train-faq h2{text-align:center}
     .train-faq details{border-bottom:1px solid rgba(26,46,26,.12);padding:16px 0}
@@ -211,8 +227,8 @@
     .train-faq summary::-webkit-details-marker{display:none}
     .train-faq summary::after{content:"+";color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:24px;line-height:1;position:absolute;right:0;top:0}
     .train-faq details[open] summary::after{content:"\2013"}
-    .train-faq details p{font-size:15px;color:#444;line-height:1.75;margin:12px 0 4px;max-width:none}
-    .who-note{max-width:720px;margin:28px 0 0;font-size:15px;color:#444;line-height:1.8}
+    .train-faq details p{font-size:16px;color:#3a3a3a;line-height:1.7;margin:12px 0 4px;max-width:none}
+    .who-note{max-width:68ch;margin:24px 0 0;font-size:17px;color:#3a3a3a;line-height:1.7}
     @media(max-width:900px){
       .develop-grid{grid-template-columns:1fr}
       .include-box{padding:24px 18px 12px}
