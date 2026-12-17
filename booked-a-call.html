@@ -4,8 +4,10 @@
   <!-- After-booking thank-you page. Not linked from the public navigation or sitemap.
        A thank-you video can be added later at the VIDEO PLACEHOLDER comment in the page body.
        Do not embed a video until that file is ready.
-       Cal.com is unchanged. If a redirect is wanted later, the public URL of this page is
-       https://brotherhoodoftheroots.com/booked-a-call.html -->
+       The confirmation card reads the booked time from the redirect query
+       (start / startTime / date, plus name) and falls back to sessionStorage.
+       A direct visit, or a visit with no valid time, keeps the card hidden.
+       Public URL: https://brotherhoodoftheroots.com/booked-a-call.html -->
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <meta name="robots" content="noindex, nofollow"/>
@@ -101,6 +103,16 @@
     .welcome h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(26px,3.1vw,42px);letter-spacing:.11em;line-height:1.35;color:var(--cream);text-wrap:balance;margin-bottom:28px}
     .welcome p{font-size:17px;font-weight:300;color:rgba(244,240,230,.92);line-height:1.8;margin-bottom:18px}
     .welcome p:last-of-type{margin-bottom:0}
+    .welcome .booking-card{max-width:540px;margin:2px auto 32px;padding:26px 32px 22px;background:#142414;border:1px solid rgba(201,168,76,.78);box-shadow:inset 0 0 0 1px rgba(201,168,76,.22), 0 18px 40px rgba(0,0,0,.24);text-align:center}
+    .welcome .booking-card[hidden],.welcome .booking-name[hidden]{display:none !important}
+    .welcome .booking-card .card-rule{width:36px;height:2px;background:var(--gold);margin:0 auto 14px}
+    .welcome .booking-kicker{margin:0 0 14px;font-family:'Jost',sans-serif;font-size:11px;font-weight:500;letter-spacing:.24em;line-height:1.4;text-transform:uppercase;color:var(--gold)}
+    .welcome .booking-when{margin:0;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:400;line-height:1.2;color:var(--cream);text-wrap:balance}
+    .welcome .booking-when .when-lead{display:block;font-style:italic;font-weight:400;font-size:22px;line-height:1.2;color:rgba(244,240,230,.86);margin-bottom:6px}
+    .welcome .booking-when .when-date{display:block;font-style:italic;font-weight:500;font-size:clamp(28px,3.5vw,38px);line-height:1.15;color:var(--cream)}
+    .welcome .booking-when .when-time{display:block;margin-top:6px;font-style:italic;font-weight:500;font-size:clamp(26px,3.1vw,34px);line-height:1.15;color:var(--gold)}
+    .welcome .booking-name{margin:14px 0 0;font-family:'Jost',sans-serif;font-size:13px;font-weight:400;letter-spacing:.12em;line-height:1.5;text-transform:uppercase;color:rgba(244,240,230,.9)}
+    .welcome .booking-note{margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(201,168,76,.28);font-family:'Jost',sans-serif;font-size:13px;font-weight:300;line-height:1.6;letter-spacing:.01em;color:rgba(244,240,230,.66)}
 
     .next{background:var(--cream);padding:88px 48px 96px}
     .next-inner{max-width:680px;margin:0 auto}
@@ -120,6 +132,9 @@
       .welcome h1{letter-spacing:.07em;font-size:clamp(22px,6.2vw,30px)}
       .welcome p{font-size:16px}
       .hero-photo{margin-bottom:40px}
+      .welcome .booking-card{padding:22px 18px 18px;margin-bottom:26px}
+      .welcome .booking-when .when-date{font-size:28px}
+      .welcome .booking-when .when-time{font-size:26px}
       .next-list li{grid-template-columns:36px 1fr;gap:12px}
     }
   </style>
@@ -178,6 +193,17 @@
     <img class="confirm-word" src="images/botr-wordmark-gold-transparent.png" alt="Brotherhood of the Roots" width="3600" height="1194"/>
     <div class="gold-rule"></div>
     <h1>THANK YOU FOR BOOKING A CALL</h1>
+    <aside class="booking-card" id="bookingCard" hidden>
+      <div class="card-rule" aria-hidden="true"></div>
+      <p class="booking-kicker">You're booked</p>
+      <p class="booking-when" id="bookingWhen">
+        <span class="when-lead">Confirmed for</span>
+        <span class="when-date" id="bookingDate"></span>
+        <span class="when-time" id="bookingTime"></span>
+      </p>
+      <p class="booking-name" id="bookingName" hidden></p>
+      <p class="booking-note">A calendar invite and confirmation email are on the way.</p>
+    </aside>
     <p>The first step of coming into community is choosing. Choosing to step out of isolation. Choosing to be seen. Choosing a real conversation.</p>
     <p>You have made that choice. A time is held for you.</p>
     <!-- VIDEO PLACEHOLDER -->
@@ -246,5 +272,124 @@
     </div>
   </div>
 </footer>
+<script>
+(function () {
+  var card = document.getElementById("bookingCard");
+  var dateEl = document.getElementById("bookingDate");
+  var timeEl = document.getElementById("bookingTime");
+  var nameEl = document.getElementById("bookingName");
+  if (!card || !dateEl || !timeEl) return;
+
+  var bookingKeys = {
+    start: true, startTime: true, date: true, attendeeStartTime: true, hostStartTime: true,
+    end: true, endTime: true, name: true, attendeeName: true, attendeeFirstName: true,
+    attendeeLastName: true, tz: true, timeZone: true, uid: true, email: true
+  };
+
+  function cleanName(value) {
+    if (typeof value !== "string") return "";
+    var text = value.replace(/[\u0000-\u001F\u007F]/g, " ").replace(/\s+/g, " ").trim();
+    if (!text) return "";
+    if (text.length > 80) text = text.slice(0, 80).trim();
+    if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(text)) return "";
+    return text;
+  }
+
+  function toInstant(value) {
+    if (typeof value !== "string") return null;
+    var text = value.trim();
+    if (!text || text.length > 80 || !/(?:T|\d{1,2}:\d{2})/.test(text)) return null;
+    var parsed = new Date(text);
+    if (isNaN(parsed.getTime())) return null;
+    var year = parsed.getUTCFullYear();
+    if (year < 2020 || year > 2100) return null;
+    return parsed;
+  }
+
+  function firstInstant(values) {
+    for (var i = 0; i < values.length; i++) {
+      var instant = toInstant(values[i]);
+      if (instant) return instant;
+    }
+    return null;
+  }
+
+  function fromQuery(params) {
+    var attempted = false;
+    params.forEach(function (value, key) {
+      if (bookingKeys[key] && value) attempted = true;
+    });
+    var first = cleanName(params.get("attendeeFirstName") || "");
+    var last = cleanName(params.get("attendeeLastName") || "");
+    var combined = cleanName((first + " " + last).trim());
+    return {
+      attempted: attempted,
+      start: firstInstant([
+        params.get("start"),
+        params.get("startTime"),
+        params.get("date"),
+        params.get("attendeeStartTime"),
+        params.get("hostStartTime")
+      ]),
+      name: cleanName(params.get("name") || "") || cleanName(params.get("attendeeName") || "") || combined
+    };
+  }
+
+  function fromStorage() {
+    try {
+      var raw = sessionStorage.getItem("botr-booked-call");
+      if (!raw) return null;
+      var data = JSON.parse(raw);
+      if (!data || typeof data !== "object") return null;
+      return {
+        start: toInstant(typeof data.start === "string" ? data.start : ""),
+        name: cleanName(typeof data.name === "string" ? data.name : "")
+      };
+    } catch (err) {
+      return null;
+    }
+  }
+
+  var params;
+  try {
+    params = new URLSearchParams(window.location.search);
+  } catch (err) {
+    params = new URLSearchParams();
+  }
+  var query = fromQuery(params);
+  var stored = query.attempted ? null : fromStorage();
+  var start = query.attempted ? query.start : (stored && stored.start);
+  var name = query.attempted ? query.name : (stored && stored.name) || "";
+  if (!start) return;
+
+  var dateLabel = "";
+  var timeLabel = "";
+  try {
+    dateLabel = new Intl.DateTimeFormat("en-US", {
+      weekday: "long",
+      month: "long",
+      day: "numeric",
+      year: "numeric"
+    }).format(start);
+    timeLabel = new Intl.DateTimeFormat("en-US", {
+      hour: "numeric",
+      minute: "2-digit",
+      hour12: true,
+      timeZoneName: "short"
+    }).format(start).replace(/[\u202f\u00a0]/g, " ");
+  } catch (err) {
+    return;
+  }
+  if (!dateLabel || !timeLabel || dateLabel === "Invalid Date" || timeLabel.indexOf("Invalid Date") !== -1) return;
+
+  dateEl.textContent = dateLabel;
+  timeEl.textContent = "at " + timeLabel;
+  if (name && nameEl) {
+    nameEl.textContent = "Reserved for " + name;
+    nameEl.hidden = false;
+  }
+  card.hidden = false;
+})();
+</script>
 </body>
 </html>

@@ -220,16 +220,164 @@
     layout: "month_view",
     config: { layout: "month_view", theme: "light" }
   });
+  var botrBooking = { start: "", end: "", name: "", tz: "", uid: "" };
+  var botrRedirectQueued = false;
+
+  function botrText(value) {
+    if (typeof value === "string") return value.trim();
+    if (typeof value === "number" && isFinite(value)) return String(value);
+    if (value instanceof Date && !isNaN(value.getTime())) return value.toISOString();
+    return "";
+  }
+
+  function botrObject(value) {
+    if (!value || typeof value !== "object" || Array.isArray(value)) return null;
+    return value;
+  }
+
+  function botrCleanName(value) {
+    var text = botrText(value).replace(/[\u0000-\u001F\u007F]/g, " ").replace(/\s+/g, " ").trim();
+    if (!text) return "";
+    if (text.length > 80) text = text.slice(0, 80).trim();
+    if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(text)) return "";
+    return text;
+  }
+
+  function botrCleanToken(value, pattern, max) {
+    var text = botrText(value);
+    if (!text || text.length > max || !pattern.test(text)) return "";
+    return text;
+  }
+
+  function botrInstant(value) {
+    var text = botrText(value);
+    if (!text || text.length > 80 || !/(?:T|\d{1,2}:\d{2})/.test(text)) return "";
+    var parsed = new Date(text);
+    if (isNaN(parsed.getTime())) return "";
+    var year = parsed.getUTCFullYear();
+    if (year < 2020 || year > 2100) return "";
+    return parsed.toISOString();
+  }
+
+  function botrFirstInstant(values) {
+    for (var i = 0; i < values.length; i++) {
+      var instant = botrInstant(values[i]);
+      if (instant) return instant;
+    }
+    return "";
+  }
+
+  function botrPerson(value) {
+    if (typeof value === "string") return botrCleanName(value);
+    var obj = botrObject(value);
+    if (!obj) return "";
+    return botrCleanName(obj.name) || botrCleanName(obj.value);
+  }
+
+  function botrFirstPerson(list) {
+    if (!Array.isArray(list)) return "";
+    for (var i = 0; i < list.length; i++) {
+      var name = botrPerson(list[i]);
+      if (name) return name;
+    }
+    return "";
+  }
+
+  function botrPayload(event) {
+    if (!event || typeof event !== "object") return {};
+    var detail = botrObject(event.detail);
+    var data = null;
+    if (detail) {
+      if (detail.data && typeof detail.data === "object") data = detail.data;
+      else if (detail.startTime || detail.date || detail.booking || detail.start || detail.uid || detail.name) data = detail;
+    }
+    if (!data && event.data && typeof event.data === "object") data = event.data;
+    if (!data && (event.startTime || event.date || event.booking || event.start || event.uid)) data = event;
+    if (Array.isArray(data)) data = data[0];
+    return botrObject(data) || {};
+  }
+
+  function botrExtractBooking(event) {
+    var data = botrPayload(event);
+    var booking = botrObject(data.booking) || {};
+    var responses = botrObject(data.responses) || botrObject(booking.responses) || {};
+    var firstSlot = Array.isArray(data.allBookings) ? data.allBookings[0] : null;
+    var title = botrText(data.title);
+    var name = botrPerson(data.attendee)
+      || botrFirstPerson(data.attendees)
+      || botrPerson(booking.attendee)
+      || botrFirstPerson(booking.attendees)
+      || botrCleanName(data.attendeeName)
+      || botrPerson(responses.name)
+      || botrPerson(responses.attendeeName);
+    if (!name) {
+      var loose = botrCleanName(data.name);
+      if (loose && loose !== title) name = loose;
+    }
+    var attendee = botrObject(data.attendee) || {};
+    var bookedAttendee = botrObject(booking.attendee) || (Array.isArray(booking.attendees) ? botrObject(booking.attendees[0]) : null) || {};
+    return {
+      start: botrFirstInstant([
+        data.startTime,
+        booking.startTime,
+        data.start,
+        booking.start,
+        data.date,
+        booking.date,
+        firstSlot && firstSlot.startTime
+      ]),
+      end: botrFirstInstant([data.endTime, booking.endTime, data.end, booking.end, firstSlot && firstSlot.endTime]),
+      name: name,
+      tz: botrCleanToken(
+        data.timeZone || attendee.timeZone || bookedAttendee.timeZone || data.attendeeTimeZone || "",
+        /^[A-Za-z0-9_+\-./]+$/,
+        80
+      ),
+      uid: botrCleanToken(data.uid || booking.uid || "", /^[A-Za-z0-9_-]+$/, 128)
+    };
+  }
+
+  function botrRememberBooking(event) {
+    var incoming = { start: "", end: "", name: "", tz: "", uid: "" };
+    try {
+      incoming = botrExtractBooking(event);
+    } catch (err) {
+      incoming = { start: "", end: "", name: "", tz: "", uid: "" };
+    }
+    if (incoming.start) botrBooking.start = incoming.start;
+    if (incoming.end) botrBooking.end = incoming.end;
+    if (incoming.name) botrBooking.name = incoming.name;
+    if (incoming.tz) botrBooking.tz = incoming.tz;
+    if (incoming.uid) botrBooking.uid = incoming.uid;
+    try {
+      sessionStorage.setItem("botr-booked-call", JSON.stringify(botrBooking));
+    } catch (err) {}
+    if (botrRedirectQueued) return;
+    botrRedirectQueued = true;
+    // V1 and V2 can both fire for one booking. Wait one tick so the second
+    // payload can fill in fields the first one did not carry, then redirect once.
+    setTimeout(function () {
+      var params = new URLSearchParams();
+      if (botrBooking.start) params.set("start", botrBooking.start);
+      if (botrBooking.name) params.set("name", botrBooking.name);
+      if (botrBooking.tz) params.set("tz", botrBooking.tz);
+      if (botrBooking.uid) params.set("uid", botrBooking.uid);
+      if (botrBooking.end) params.set("end", botrBooking.end);
+      var query = params.toString();
+      window.location.href = "/booked-a-call.html" + (query ? "?" + query : "");
+    }, 0);
+  }
+
   Cal.ns.discovery("on", {
     action: "bookingSuccessful",
-    callback: function () {
-      window.location.href = "/booked-a-call.html";
+    callback: function (e) {
+      botrRememberBooking(e);
     }
   });
   Cal.ns.discovery("on", {
     action: "bookingSuccessfulV2",
-    callback: function () {
-      window.location.href = "/booked-a-call.html";
+    callback: function (e) {
+      botrRememberBooking(e);
     }
   });
   Cal.ns.discovery("ui", {
