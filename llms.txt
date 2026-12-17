@@ -16,7 +16,7 @@ Leaders named on the site: Mason Mostajo (Co Founder), Alec Vishal Rouben (Co Fo
 
 ## Contact
 
-- Book a free 15-minute call: https://cal.com/brotherhoodoftheroots/book-a-call
+- Book a free 15-minute discovery call: https://brotherhoodoftheroots.com/book-a-call.html (the page embeds https://cal.com/brotherhoodoftheroots/book-a-call)
 - After booking, the private thank-you page is https://brotherhoodoftheroots.com/booked-a-call.html. It is not in the public navigation or the sitemap. A thank-you video can be added on that page later. No video is embedded yet.
 - Email: brotherhoodoftheroots@gmail.com
 - Instagram: https://www.instagram.com/brotherhoodoftheroots/
@@ -27,6 +27,7 @@ Leaders named on the site: Mason Mostajo (Co Founder), Alec Vishal Rouben (Co Fo
 ## Key pages
 
 - [Home](https://brotherhoodoftheroots.com/): Men's work and co-ed councils in Boulder, Colorado
+- [Book a Call](https://brotherhoodoftheroots.com/book-a-call.html): Free 15-minute discovery call with founders Alec Vishal Rouben and Mason Mostajo. The page embeds the Cal.com calendar.
 - [About](https://brotherhoodoftheroots.com/about.html): Who BOTR is, where gatherings happen, and how to join
 - [Men's Council](https://brotherhoodoftheroots.com/mens-council.html): Monthly council at the Starhouse in Boulder, with 2027 dates
 - [The Way of We](https://brotherhoodoftheroots.com/coed-council.html): March 2027 immersion and separate recurring co-ed councils

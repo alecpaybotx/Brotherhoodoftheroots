@@ -188,7 +188,7 @@
   <div class="section-inner form-wrap">
     <div class="gold-rule" style="margin:0 0 28px 0"></div>
     <p class="form-note">Fill out the form below to start your journey with us. We read every application personally, take your time and share as much as feels right.</p>
-    <p class="call-invite">Prefer to talk first? <a href="https://cal.com/brotherhoodoftheroots/book-a-call" target="_blank" rel="noopener">Book a Call</a>. It is a free 15-minute call with Brotherhood of the Roots.</p>
+    <p class="call-invite">Prefer to talk first? <a href="book-a-call.html">Book a Call</a>. It is a free 15-minute call with Brotherhood of the Roots.</p>
 
     <form id="join-form" action="https://formspree.io/f/mjygnljk" method="POST">
       <div class="form-row">
@@ -306,7 +306,7 @@
     }).then(function(response){
       if(response.ok){
         form.reset();
-        status.innerHTML = 'Thank you, your application has been received. We\'ll be in touch soon.<br><a class="btn btn-dark" href="https://cal.com/brotherhoodoftheroots/book-a-call" target="_blank" rel="noopener">Book a Call</a><span class="call-note">A free 15-minute call with Brotherhood of the Roots.</span>';
+        status.innerHTML = 'Thank you, your application has been received. We\'ll be in touch soon.<br><a class="btn btn-dark" href="book-a-call.html">Book a Call</a><span class="call-note">A free 15-minute call with Brotherhood of the Roots.</span>';
         status.className = 'form-status success';
       } else {
         response.json().then(function(json){
