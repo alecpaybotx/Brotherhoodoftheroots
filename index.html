@@ -103,12 +103,30 @@
     .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
     .hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 25%}
     .hero-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(15,28,15,.4) 0%,rgba(15,28,15,.72) 100%)}
-    .hero-content{position:relative;z-index:2;text-align:center;padding:120px 24px 60px;max-width:840px}
+    .hero-content{position:relative;z-index:2;text-align:center;padding:120px 24px 32px;max-width:840px}
     .hero-eyebrow{font-size:11px;letter-spacing:.25em;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
     .hero-place{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:rgba(244,240,230,.85);margin-bottom:18px}
     .hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(46px,8vw,86px);font-weight:300;color:var(--cream);line-height:1.06;margin-bottom:10px}
     .hero h1 em{font-style:italic;color:var(--gold)}
     .hero-sub{font-size:15px;color:rgba(244,240,230,.78);max-width:540px;margin:22px auto 38px;line-height:1.85}
+    .spotify-pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;padding:12px 22px 12px 14px;border-radius:999px;background:#101c10;border:1.5px solid var(--gold);color:var(--cream);font-family:'Jost',sans-serif;font-size:13px;font-weight:500;letter-spacing:.04em;line-height:1;text-decoration:none;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:background .2s,border-color .2s,transform .2s}
+    .spotify-pill:hover{background:var(--forest);border-color:#1DB954;color:var(--cream);transform:translateY(-1px)}
+    .spotify-pill:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    .spotify-pill svg{width:22px;height:22px;display:block;flex:none;fill:#1DB954}
+    .podcast-feature-actions .spotify-pill{margin-top:0;background:#0c160c}
+    @media(max-width:768px){
+      .hero-content{padding:92px 20px 36px}
+      .hero-sub{margin:14px auto 22px;line-height:1.7}
+      .hero .cta-actions{flex-wrap:nowrap;gap:10px}
+      .hero .cta-actions .btn{padding:13px 18px;letter-spacing:.08em}
+      .hero .call-note{margin-top:12px}
+      .hero .spotify-pill{margin-top:14px}
+    }
+    @media(max-width:420px){
+      .spotify-pill{font-size:12px;letter-spacing:.02em;padding:11px 16px 11px 12px;gap:8px}
+      .spotify-pill svg{width:20px;height:20px}
+      .hero .cta-actions .btn{padding:13px 14px}
+    }
     .intro{background:var(--light)}
     .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
     .intro-text h2{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,4vw,50px);font-weight:400;line-height:1.2;color:var(--forest);margin-bottom:20px}
@@ -285,6 +303,10 @@
       <a href="book-a-call.html" class="btn btn-outline">Book a Call</a>
     </div>
     <p class="call-note">A free 15-minute call with Brotherhood of the Roots.</p>
+    <a class="spotify-pill" href="https://open.spotify.com/show/5aZOMvNRYHMKpJTJCs3jY3" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+      Listen to BOTR Podcast
+    </a>
   </div>
 </section>
 
@@ -355,7 +377,10 @@
       <h3>It Wasn't Your Fault, But It's Your Responsibility: Breaking the Cycle of the Mother &amp; Father Wound</h3>
       <p>Conversations between men, around the fire. New episodes weekly, with Alec Vishal Rouben and Mason Mostajo.</p>
       <div class="podcast-feature-actions">
-        <a class="btn btn-gold" href="https://open.spotify.com/episode/5Fq2J4A6tB3JP7xG76DBh7" target="_blank" rel="noopener">Listen</a>
+        <a class="spotify-pill" href="https://open.spotify.com/show/5aZOMvNRYHMKpJTJCs3jY3" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+          Listen to BOTR Podcast
+        </a>
         <a class="btn btn-outline" href="https://www.youtube.com/watch?v=FXAXz1UFZb0" target="_blank" rel="noopener">Watch</a>
         <a class="more" href="/podcast">The podcast</a>
       </div>
