@@ -1,55 +1,65 @@
 # Brotherhood of the Roots — https://brotherhoodoftheroots.com/
 # Search and AI crawlers may read the public site.
-# The two confirmation pages are private thank-you pages.
+# Confirmation and post-booking thank-you pages are private.
 
 User-agent: *
 Allow: /
 Disallow: /confirmation.html
 Disallow: /confirmation-way-of-we.html
+Disallow: /booked-a-call.html
 
 User-agent: GPTBot
 Allow: /
 Disallow: /confirmation.html
 Disallow: /confirmation-way-of-we.html
+Disallow: /booked-a-call.html
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /confirmation.html
 Disallow: /confirmation-way-of-we.html
+Disallow: /booked-a-call.html
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /confirmation.html
 Disallow: /confirmation-way-of-we.html
+Disallow: /booked-a-call.html
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /confirmation.html
 Disallow: /confirmation-way-of-we.html
+Disallow: /booked-a-call.html
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /confirmation.html
 Disallow: /confirmation-way-of-we.html
+Disallow: /booked-a-call.html
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /confirmation.html
 Disallow: /confirmation-way-of-we.html
+Disallow: /booked-a-call.html
 
 User-agent: anthropic-ai
 Allow: /
 Disallow: /confirmation.html
 Disallow: /confirmation-way-of-we.html
+Disallow: /booked-a-call.html
 
 User-agent: CCBot
 Allow: /
 Disallow: /confirmation.html
 Disallow: /confirmation-way-of-we.html
+Disallow: /booked-a-call.html
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /confirmation.html
 Disallow: /confirmation-way-of-we.html
+Disallow: /booked-a-call.html
 
 Sitemap: https://brotherhoodoftheroots.com/sitemap.xml

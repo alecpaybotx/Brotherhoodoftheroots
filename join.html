@@ -109,7 +109,12 @@
     .breadcrumb a:hover{color:var(--cream)}
     .form-section{background:var(--light)}
     .form-wrap{max-width:640px;margin:0 auto}
-    .form-note{font-size:14px;color:#666;line-height:1.8;margin-bottom:36px}
+    .form-note{font-size:14px;color:#666;line-height:1.8;margin-bottom:16px}
+    .call-invite{font-size:14px;color:#555;line-height:1.8;margin-bottom:36px}
+    .call-invite a{color:var(--sage);text-decoration:none;font-weight:500}
+    .call-invite a:hover{color:var(--gold)}
+    .form-status .btn{margin-top:14px}
+    .form-status .call-note{display:block;margin-top:10px;font-size:13px;color:#2d4a2d}
     .form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
     @media(max-width:640px){.form-row{grid-template-columns:1fr}}
     .field{margin-bottom:22px}
@@ -183,6 +188,7 @@
   <div class="section-inner form-wrap">
     <div class="gold-rule" style="margin:0 0 28px 0"></div>
     <p class="form-note">Fill out the form below to start your journey with us. We read every application personally, take your time and share as much as feels right.</p>
+    <p class="call-invite">Prefer to talk first? <a href="https://cal.com/brotherhoodoftheroots/book-a-call" target="_blank" rel="noopener">Book a Call</a>. It is a free 15-minute call with Brotherhood of the Roots.</p>
 
     <form id="join-form" action="https://formspree.io/f/mjygnljk" method="POST">
       <div class="form-row">
@@ -300,7 +306,7 @@
     }).then(function(response){
       if(response.ok){
         form.reset();
-        status.textContent = "Thank you, your application has been received. We'll be in touch soon.";
+        status.innerHTML = 'Thank you, your application has been received. We\'ll be in touch soon.<br><a class="btn btn-dark" href="https://cal.com/brotherhoodoftheroots/book-a-call" target="_blank" rel="noopener">Book a Call</a><span class="call-note">A free 15-minute call with Brotherhood of the Roots.</span>';
         status.className = 'form-status success';
       } else {
         response.json().then(function(json){
