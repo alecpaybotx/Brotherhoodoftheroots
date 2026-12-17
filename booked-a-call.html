@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <!-- After-booking thank-you page. Not linked from the public navigation.
-       When a thank-you video file exists, replace the marked VIDEO PLACEHOLDER below.
+       A thank-you video can be added later at the VIDEO PLACEHOLDER comment in the page body.
        Do not embed a video until that file is ready.
        Cal.com is unchanged. If a redirect is wanted later, the public URL of this page is
        https://brotherhoodoftheroots.com/booked-a-call.html -->
@@ -109,15 +109,11 @@
     .confirm-section p{font-size:17px;font-weight:400;color:rgba(244,240,230,.95);line-height:1.75;margin-bottom:18px;max-width:560px;margin-left:auto;margin-right:auto}
     .confirm-actions{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap:16px}
     .confirm-section .confirm-close{margin-top:28px;font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3vw,34px);font-style:italic;font-weight:400;color:var(--gold);max-width:none}
-    .video-slot{margin:32px auto 8px;max-width:560px;min-height:220px;border:1px dashed rgba(201,168,76,.7);background:rgba(244,240,230,.05);padding:48px 28px;border-radius:2px;display:flex;flex-direction:column;align-items:center;justify-content:center}
-    .video-kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
-    .confirm-section .video-slot p{font-size:15px;font-weight:300;color:rgba(244,240,230,.78);margin:0}
     @media(max-width:768px){
       .confirm-section{padding:120px 16px 64px}
       .confirm-inner{max-width:100%}
       .confirm-logo{width:112px;height:112px;margin-bottom:24px}
       .confirm-section p{font-size:16px}
-      .video-slot{padding:36px 16px;min-height:180px}
     }
 </style>
 </head>
@@ -170,11 +166,7 @@
     <p>Your free 15-minute call with Brotherhood of the Roots is reserved. We look forward to speaking with you.</p>
     <p>Check the confirmation from your booking for the time and how to join.</p>
 
-    <!-- VIDEO PLACEHOLDER: replace this entire .video-slot block with a <video> when the thank-you video file exists. Do not embed a video until that file is ready. -->
-    <div class="video-slot" role="region" aria-label="Reserved space for a thank-you video">
-      <p class="video-kicker">Thank-you video</p>
-      <p>This space is reserved for a thank-you video. It will be added here later.</p>
-    </div>
+    <!-- VIDEO PLACEHOLDER: add a thank-you <video> here when the file exists. Do not embed a video until that file is ready. -->
 
     <p class="confirm-close">Root, Rise, and Remember.</p>
     <div class="confirm-actions">
