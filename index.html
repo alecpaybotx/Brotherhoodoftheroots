@@ -55,6 +55,8 @@
     .btn-dark:hover{background:var(--moss)}
     .btn-outline{border:1px solid rgba(244,240,230,.5);color:var(--cream)}
     .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+    .cta-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px}
+    .call-note{font-size:13px;font-weight:300;line-height:1.6;letter-spacing:.02em;margin:16px auto 0;max-width:34em;color:rgba(244,240,230,.78)}
     section{padding:100px 48px}
     .section-inner{max-width:1100px;margin:0 auto}
     .gold-rule{width:48px;height:2px;background:var(--gold);margin:0 auto 32px}
@@ -114,10 +116,11 @@
     .intro-img{position:relative}
     .intro-img img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;display:block}
     .intro-img::after{content:'';position:absolute;inset:-10px -10px 10px 10px;border:1px solid var(--gold);z-index:-1;opacity:.4}
-    .roots-banner{background:var(--forest);padding:0;position:relative;width:100%;min-height:600px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .roots-banner{background:var(--forest);padding:52px 48px;position:relative;width:100%;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
     .roots-banner video{width:100%;height:100%;object-fit:cover;display:block;position:absolute;top:0;left:0}
     .roots-banner .section-inner{position:relative;z-index:2;text-align:center}
-    .roots-banner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,4vw,46px);font-weight:300;color:var(--cream);margin-bottom:28px;font-style:italic;text-shadow:0 2px 10px rgba(0,0,0,0.5)}
+    .roots-banner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,4vw,46px);font-weight:300;color:var(--cream);margin-bottom:0;font-style:italic;text-shadow:0 2px 10px rgba(0,0,0,0.5)}
+    @media(max-width:768px){.roots-banner{padding:36px 24px}}
     .roots-video{margin-top:40px;display:flex;justify-content:center}
     .roots-video iframe{max-width:100%;height:auto;border-radius:4px;box-shadow:0 8px 32px rgba(0,0,0,0.3)}
     .programs-title{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.5vw,42px);font-weight:400;color:var(--forest);text-align:center;margin-bottom:56px}
@@ -177,6 +180,7 @@
     .cta-section .section-inner{position:relative;z-index:2}
     .cta-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,5vw,64px);font-weight:300;color:var(--cream);line-height:1.15;margin-bottom:14px}
     .cta-section p{font-size:15px;color:rgba(244,240,230,.7);margin-bottom:38px}
+    .cta-section .call-note{font-size:13px;color:rgba(244,240,230,.78);margin:16px auto 0;max-width:34em}
     @media(max-width:768px){
       .intro-grid{grid-template-columns:1fr;gap:40px}
       .intro-img::after{display:none}
@@ -256,7 +260,11 @@
     <p class="hero-place">Boulder, Colorado</p>
     <h1>Rooted in Brotherhood<br><em>Rising in Mastery</em></h1>
     <p class="hero-sub">BOTR is where radical ownership meets relational intimacy. We help build a future where families thrive, communities flourish, and our ancestors' prayers are finally answered.</p>
-    <a href="join.html" class="btn btn-gold">Join Now</a>
+    <div class="cta-actions">
+      <a href="join.html" class="btn btn-gold">Join Now</a>
+      <a href="book-a-call.html" class="btn btn-outline">Book a Call</a>
+    </div>
+    <p class="call-note">A free 15-minute call with Brotherhood of the Roots.</p>
   </div>
 </section>
 
@@ -412,7 +420,11 @@
     <div class="gold-rule"></div>
     <h2>Join the Brotherhood</h2>
     <p>We'll be with you every step of the way.</p>
-    <a href="join.html" class="btn btn-gold">Claim your seat</a>
+    <div class="cta-actions">
+      <a href="join.html" class="btn btn-gold">Claim your seat</a>
+      <a href="book-a-call.html" class="btn btn-outline">Book a Call</a>
+    </div>
+    <p class="call-note">A free 15-minute call with Brotherhood of the Roots.</p>
     <p style="margin-top:22px;margin-bottom:0"><a href="https://chat.whatsapp.com/C1fdUMUD5wP9dFSeGmWYpU?mode=gi_t" target="_blank" style="color:var(--gold);text-decoration:none;font-size:13px;letter-spacing:.05em">Prefer WhatsApp? Join our community chat →</a></p>
   </div>
 </section>

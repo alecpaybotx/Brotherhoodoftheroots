@@ -51,6 +51,11 @@
     .btn-gold:hover{background:#b8952e}
     .btn-dark{background:var(--forest);color:var(--cream)}
     .btn-dark:hover{background:var(--moss)}
+    .btn-outline{border:1px solid rgba(244,240,230,.5);color:var(--cream)}
+    .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+    .cta-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px}
+    .call-note{font-size:13px;font-weight:300;line-height:1.6;letter-spacing:.02em;margin:16px auto 0;max-width:34em;color:#555}
+    .join-strip .call-note{color:rgba(244,240,230,.78)}
     .gold-rule{width:48px;height:2px;background:var(--gold);margin:0 0 22px 0}
     .gold-rule-center{width:48px;height:2px;background:var(--gold);margin:0 auto 32px}
     footer{background:var(--forest);padding:64px 48px;color:rgba(244,240,230,.6)}
@@ -495,6 +500,8 @@
   <a href="https://square.link/u/ZxTUA38l" target="_blank" class="btn btn-gold">Register and Pay</a>
   <p class="pay-note">Payment plans available. At checkout, choose Apple&nbsp;Pay and select Klarna to split your payment over time.</p>
   <p class="sales-note">All sales final; credit toward a future event. <a href="refund-policy.html">Refund policy</a></p>
+  <p class="call-note">Questions before you register? Book a free 15-minute call with Brotherhood of the Roots.</p>
+  <a href="book-a-call.html" class="btn btn-dark" style="margin-top:16px">Book a Call</a>
   <div class="train-faq">
     <h2>Common questions</h2>
     <details>
@@ -527,8 +534,12 @@
 <section class="join-strip">
   <div class="gold-rule-center"></div>
   <h2>Ready to begin?</h2>
-  <a href="https://square.link/u/ZxTUA38l" target="_blank" class="btn btn-gold">Register and Pay</a>
-  <a href="join.html" class="btn btn-dark">Get in Touch</a>
+  <div class="cta-actions">
+    <a href="https://square.link/u/ZxTUA38l" target="_blank" class="btn btn-gold">Register and Pay</a>
+    <a href="join.html" class="btn btn-dark">Get in Touch</a>
+    <a href="book-a-call.html" class="btn btn-outline">Book a Call</a>
+  </div>
+  <p class="call-note">A free 15-minute call with Brotherhood of the Roots.</p>
   <p class="sales-note">All sales final; credit toward a future event. <a href="refund-policy.html">Refund policy</a></p>
 </section>
 
