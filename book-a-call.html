@@ -83,6 +83,7 @@
       .footer-bottom{flex-direction:column;gap:10px;text-align:center}
       .call-hero{padding:112px 20px 56px}
       .calendar-section{padding:56px 20px 72px}
+      .scene-row{grid-template-columns:1fr}
     }
 
     .call-hero{background:var(--forest);text-align:center;padding:128px 48px 72px}
@@ -92,14 +93,12 @@
     .call-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,5vw,62px);font-weight:400;color:var(--cream);line-height:1.12;margin-bottom:16px}
     .call-hero h1 em{font-style:italic;color:var(--gold)}
     .call-hero .lede{font-size:17px;color:rgba(244,240,230,.9);max-width:640px;margin:0 auto 8px;line-height:1.75}
-    .together{margin:36px auto 0;max-width:860px}
+    .together{margin:36px auto 0;max-width:520px}
     .together img{width:100%;height:auto;display:block;border:1px solid rgba(201,168,76,.4)}
     .together figcaption{margin-top:12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(244,240,230,.72)}
-    .founder-row{display:flex;justify-content:center;gap:36px;margin-top:32px;flex-wrap:wrap}
-    .founder-row a{width:160px;text-decoration:none;color:var(--cream)}
-    .founder-row img{width:160px;height:200px;object-fit:cover;object-position:center 18%;display:block;border:1px solid rgba(201,168,76,.45)}
-    .founder-row strong{display:block;margin-top:12px;font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600}
-    .founder-row span{display:block;margin-top:2px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+    .scene-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px auto 0;max-width:860px}
+    .scene-row img{width:100%;height:300px;object-fit:cover;object-position:center center;display:block;border:1px solid rgba(201,168,76,.4)}
+    .scene-row img.scene-ceremony{object-position:center 34%}
 
     .calendar-section{background:var(--light);padding:72px 48px 88px;text-align:center}
     .calendar-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,4vw,48px);font-weight:400;color:var(--forest);margin-bottom:12px}
@@ -161,21 +160,12 @@
     <h1>A 15-minute <em>discovery call</em></h1>
     <p class="lede">A free 15-minute call with Brotherhood of the Roots founders Alec Vishal Rouben and Mason Mostajo.</p>
     <figure class="together">
-      <img src="images/alec-mason-ember.jpg" alt="Alec Vishal Rouben and Mason Mostajo together outdoors" width="2300" height="1536"/>
+      <img src="images/index-7.jpg" alt="Alec Vishal Rouben and Mason Mostajo smiling together" width="874" height="1311"/>
       <figcaption>Alec and Mason</figcaption>
     </figure>
-    <div class="founder-row">
-      <!-- leaders-alec.jpg is Alec on the leaders page. Mason's portrait on that page is images/leaders-cody.jpg. images/leaders-mason.jpg is Cody ThunderEagle Watts. -->
-      <a href="leaders.html">
-        <img src="images/leaders-alec.jpg" alt="Alec Vishal Rouben" width="640" height="800"/>
-        <strong>Alec Vishal Rouben</strong>
-        <span>Co Founder</span>
-      </a>
-      <a href="leaders.html">
-        <img src="images/leaders-cody.jpg" alt="Mason Mostajo" width="640" height="800"/>
-        <strong>Mason Mostajo</strong>
-        <span>Co Founder</span>
-      </a>
+    <div class="scene-row">
+      <img class="scene-ceremony" src="images/index-5.jpg" alt="A man kneeling with a candle during ceremony while others sit behind him" width="963" height="1205"/>
+      <img src="images/coed-ra-britt.jpg" alt="A woman and a man in winter layers standing together outdoors" width="1400" height="935"/>
     </div>
   </div>
 </section>
