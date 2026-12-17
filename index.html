@@ -180,6 +180,9 @@
     .gallery-track::-webkit-scrollbar{display:none}
     .gallery-item{flex-shrink:0;width:295px;aspect-ratio:3/4;overflow:hidden;position:relative}
     .gallery-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+    .gallery-item img.frame-brotherhood{object-position:center 36%}
+    .gallery-item img.frame-coed{object-position:center 58%}
+    .gallery-item img.frame-starhouse{object-position:center center}
     .gallery-item:hover img{transform:scale(1.04)}
     .gallery-link{display:block;width:100%;height:100%;position:absolute;inset:0;z-index:2}
     .gallery-caption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(20,38,20,.88),transparent);padding:32px 16px 14px;color:var(--cream);font-size:11px;letter-spacing:.1em;text-transform:uppercase;z-index:3;transition:color .2s}
@@ -202,6 +205,7 @@
     @media(max-width:768px){
       .intro-grid{grid-template-columns:1fr;gap:40px}
       .intro-img::after{display:none}
+      .intro-img img{height:auto;aspect-ratio:1/1;object-position:center center}
       .programs-grid{grid-template-columns:1fr}
       .t-grid{grid-template-columns:1fr}
       .roots-video{margin-top:20px}
@@ -416,7 +420,7 @@
   <div class="gallery-header"><p>Our Community</p></div>
   <div class="gallery-track">
     <div class="gallery-item">
-      <picture><source srcset="images/index-4.webp" type="image/webp"><img src="images/index-4.jpg" alt="Men in an outdoor circle during Men's Council, hands resting on one man's shoulders" width="1311" height="875" loading="lazy"></picture>
+      <picture><source srcset="images/community-group-starhouse.webp" type="image/webp"><img class="frame-starhouse" src="images/community-group-starhouse.jpg" alt="The Brotherhood of the Roots community gathered under the StarHouse dome" width="1600" height="1067" loading="lazy"></picture>
       <a href="mens-council.html" class="gallery-link"></a>
       <div class="gallery-caption">Men's Council</div>
     </div>
@@ -431,12 +435,12 @@
       <div class="gallery-caption">Embodiment Work</div>
     </div>
     <div class="gallery-item">
-      <picture><source srcset="images/index-7.webp" type="image/webp"><img src="images/index-7.jpg" alt="Two men smiling together, with a drum and feathers in the foreground" width="874" height="1311" loading="lazy"></picture>
+      <picture><source srcset="images/community-mens-circle.webp" type="image/webp"><img class="frame-brotherhood" src="images/community-mens-circle.jpg" alt="Brothers gathered under string lights, hands resting on a man's head and shoulders" width="462" height="728" loading="lazy"></picture>
       <a href="mens-council.html" class="gallery-link"></a>
       <div class="gallery-caption">Brotherhood</div>
     </div>
     <div class="gallery-item">
-      <picture><source srcset="images/coed-ra-britt.webp" type="image/webp"><img src="images/coed-ra-britt.jpg" alt="A woman and a man in winter layers standing together outdoors in the mountains" width="1400" height="935" loading="lazy"></picture>
+      <picture><source srcset="images/coed-relational-work.webp" type="image/webp"><img class="frame-coed" src="images/coed-relational-work.jpg" alt="Three people sharing a close group hug on a wood floor" width="1206" height="1805" loading="lazy"></picture>
       <a href="coed-council.html" class="gallery-link"></a>
       <div class="gallery-caption">Co-Ed Relational Work</div>
     </div>
