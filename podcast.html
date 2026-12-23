@@ -1044,6 +1044,7 @@
     questionStatus.hidden = false;
     questionStatus.className = 'form-status ' + kind;
     questionStatus.textContent = message;
+    questionStatus.scrollIntoView({behavior: 'smooth', block: 'nearest'});
   }
 
   form.addEventListener('submit', function(event){
