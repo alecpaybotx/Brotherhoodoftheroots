@@ -9,7 +9,7 @@
   <meta property="og:site_name" content="Brotherhood of the Roots">
   <meta property="og:title" content="The Brotherhood of the Roots Podcast | Men's Work in Boulder, Colorado">
   <meta property="og:url" content="https://brotherhoodoftheroots.com/podcast.html">
-  <meta property="og:description" content="A men's podcast from Brotherhood of the Roots in Boulder, Colorado. Brotherhood, men's work, the father wound, and the mother wound. New episodes weekly.">
+  <meta property="og:description" content="A men's podcast from Brotherhood of the Roots in Boulder, Colorado. Brotherhood, men's work, the father wound, and the mother wound. New episodes every Thursday after 10am MST.">
   <meta property="og:image" content="https://brotherhoodoftheroots.com/images/botr-podcast-cover-1400.jpg">
   <meta property="og:image:width" content="1400">
   <meta property="og:image:height" content="1400">
@@ -17,7 +17,7 @@
   <meta property="og:image:alt" content="Brotherhood of the Roots Podcast cover, a black and white woven circle">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="The Brotherhood of the Roots Podcast | Men's Work in Boulder, Colorado">
-  <meta name="twitter:description" content="A men's podcast from Brotherhood of the Roots in Boulder, Colorado. Brotherhood, men's work, the father wound, and the mother wound. New episodes weekly.">
+  <meta name="twitter:description" content="A men's podcast from Brotherhood of the Roots in Boulder, Colorado. Brotherhood, men's work, the father wound, and the mother wound. New episodes every Thursday after 10am MST.">
   <meta name="twitter:image" content="https://brotherhoodoftheroots.com/images/botr-podcast-cover-1400.jpg">
   <meta name="twitter:image:alt" content="Brotherhood of the Roots Podcast cover, a black and white woven circle">
   <link rel="canonical" href="https://brotherhoodoftheroots.com/podcast.html">
@@ -185,7 +185,7 @@
     .pod-hero h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(40px,6.4vw,76px);line-height:1.05;color:var(--cream);margin:16px 0 14px}
     .pod-hero h1 em{font-style:italic;color:var(--gold)}
     .pod-hero .lede{font-size:18px;color:rgba(244,240,230,.82);margin-bottom:32px}
-    .pod-hero .weekly{margin-top:22px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,240,230,.62)}
+    .pod-hero .weekly{display:inline-block;margin-top:26px;padding:10px 18px;border:1px solid rgba(201,168,76,.7);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
     .section-head{text-align:center;margin-bottom:40px}
     .section-head h2,.hosts h2,.question h2,.share h2,.close-cta h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(32px,4vw,52px);color:var(--forest);line-height:1.15}
     .section-head h2 em,.close-cta h2 em{font-style:italic;color:var(--gold)}
@@ -195,7 +195,9 @@
     .player-kicker{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin-bottom:8px;flex-wrap:wrap}
     .player-kicker span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
     .player-shell h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(28px,3vw,40px);color:var(--forest);line-height:1.2;margin-bottom:8px}
-    .player-meta{font-size:13px;color:#777;margin-bottom:22px}
+    .player-meta{font-size:13px;color:#777;margin-bottom:10px}
+    .release-note{display:block;width:fit-content;max-width:100%;margin:0 0 22px;padding:8px 12px;background:var(--cream);border-left:3px solid var(--gold);font-size:13px;letter-spacing:.04em;color:var(--forest)}
+    .section-head .archive-schedule{display:inline-block;margin:16px auto 0;padding:8px 12px;background:var(--cream);border-left:3px solid var(--gold);font-size:14px;color:var(--forest);letter-spacing:.04em}
     .mode-switch{display:inline-flex;border:1px solid rgba(26,46,26,.16);margin-bottom:18px}
     .mode-switch button{appearance:none;background:transparent;border:none;font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:12px 18px;cursor:pointer;color:var(--forest)}
     .mode-switch button[aria-selected="true"]{background:var(--forest);color:var(--cream)}
@@ -221,6 +223,9 @@
     .next-step{margin-top:18px;font-size:14px;color:#444}
     .next-step a{color:var(--sage);font-weight:500;text-decoration:none}
     .next-step a:hover{color:var(--gold)}
+    .ask-next{margin-top:12px;font-size:14px;color:#444}
+    .ask-next a{color:var(--sage);font-weight:500;text-decoration:none}
+    .ask-next a:hover{color:var(--gold)}
     .show-all{display:block;margin:18px auto 0;background:none;border:none;color:var(--sage);font-family:'Jost',sans-serif;letter-spacing:.12em;text-transform:uppercase;font-size:12px;cursor:pointer}
     .show-all[hidden]{display:none !important}
     .platforms{background:var(--light)}
@@ -267,11 +272,21 @@
     .host h3{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:500;color:var(--forest)}
     .host .role{display:block;margin:6px 0 12px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
     .host p{font-size:15px;color:#555;max-width:34em;margin:0 auto}
-    .question{background:var(--white)}
+    .question{background:var(--white);scroll-margin-top:88px}
     .question-box{max-width:680px;margin:0 auto;background:var(--light);padding:32px 28px;border-top:3px solid var(--gold)}
-    .question-box label{display:block;font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--forest);margin-bottom:14px}
-    .question-box textarea{width:100%;min-height:120px;resize:vertical;border:1px solid rgba(26,46,26,.16);background:var(--white);padding:14px;font-family:'Jost',sans-serif;font-size:15px;font-weight:300;color:var(--body);line-height:1.6}
-    .question-box .btn{margin-top:16px}
+    .question-box .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .question-box .field{margin-bottom:18px}
+    .question-box label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--forest);font-weight:500;margin-bottom:8px}
+    .question-box label span{letter-spacing:.04em;text-transform:none;font-weight:400;color:#777}
+    .question-box input,.question-box textarea{width:100%;border:1px solid rgba(26,46,26,.16);background:var(--white);padding:13px 14px;font-family:'Jost',sans-serif;font-size:15px;font-weight:300;color:var(--body);line-height:1.6;border-radius:2px}
+    .question-box input:focus,.question-box textarea:focus{outline:none;border-color:var(--gold)}
+    .question-box textarea{min-height:120px;resize:vertical}
+    .question-box .btn{margin-top:4px}
+    .question-box .btn:disabled{opacity:.65;cursor:wait}
+    .form-status{margin-top:16px;padding:14px 16px;font-size:14px;line-height:1.6}
+    .form-status[hidden]{display:none !important}
+    .form-status.success{background:#e8f0e4;color:#2d4a2d}
+    .form-status.error{background:#f5e4e0;color:#8a3324}
     .question-alt{margin-top:16px;font-size:14px;color:#666}
     .question-alt a{color:var(--sage);text-decoration:none}
     .question-alt a:hover{color:var(--gold)}
@@ -312,6 +327,8 @@
       .ep::before{left:-29px}
       .root-list::before{left:11px}
       .share-card{padding:32px 20px}
+      .question-box{padding:24px 18px}
+      .question-box .form-row{grid-template-columns:1fr}
     }
     @media(max-width:520px){
       .mini-player{display:none !important}
@@ -386,7 +403,7 @@
       <a class="btn btn-gold" href="https://open.spotify.com/show/5aZOMvNRYHMKpJTJCs3jY3" target="_blank" rel="noopener">Listen on Spotify</a>
       <a class="btn btn-outline" href="https://www.youtube.com/playlist?list=PLFpC47xjHZ7Y" target="_blank" rel="noopener">Watch on YouTube</a>
     </div>
-    <p class="weekly">New episodes weekly</p>
+    <p class="weekly">New episodes every Thursday after 10am MST</p>
   </div>
 </section>
 
@@ -399,6 +416,7 @@
       </div>
       <h2>It Wasn't Your Fault, But It's Your Responsibility: Breaking the Cycle of the Mother &amp; Father Wound</h2>
       <p class="player-meta">Mason Mostajo and Alec Rouben · December 17, 2026</p>
+      <p class="release-note">New episodes every Thursday after 10am MST</p>
       <div class="mode-switch" role="tablist" aria-label="Watch or listen">
         <button type="button" id="tabWatch" role="tab" aria-selected="true" aria-controls="panelWatch">Watch · YouTube</button>
         <button type="button" id="tabListen" role="tab" aria-selected="false" aria-controls="panelListen">Listen · Spotify</button>
@@ -427,6 +445,12 @@
       <button type="button" data-topic="fatherhood" aria-pressed="false">Fatherhood</button>
       <button type="button" data-topic="grief" aria-pressed="false">Grief</button>
       <button type="button" data-topic="accountability" aria-pressed="false">Accountability</button>
+      <button type="button" data-topic="relationships" aria-pressed="false">Relationships &amp; partnership</button>
+      <button type="button" data-topic="purpose" aria-pressed="false">Purpose &amp; direction</button>
+      <button type="button" data-topic="anger" aria-pressed="false">Anger &amp; emotional strength</button>
+      <button type="button" data-topic="shame" aria-pressed="false">Shame &amp; honesty</button>
+      <button type="button" data-topic="leadership" aria-pressed="false">Leadership &amp; integrity</button>
+      <button type="button" data-topic="numbing" aria-pressed="false">Numbing &amp; distraction</button>
     </div>
 
     <div class="topic-panel" data-panel="all">
@@ -456,7 +480,7 @@
       <article class="result-card">
         <p class="ep-num">Episode 1</p>
         <h3>What does it actually mean to be your brother's keeper?</h3>
-        <p>Alec and Mason on brotherhood and belonging, and why this community in Colorado is built on getting called in instead of called out.</p>
+        <p>Alec Rouben and Mason Mostajo on brotherhood and belonging, and why this community in Colorado is built on getting called in instead of called out.</p>
         <div class="ep-actions">
           <a class="text-btn" href="https://youtu.be/Z_JD6SOzwwM" target="_blank" rel="noopener">Watch</a>
           <a class="text-btn" href="https://open.spotify.com/episode/5c2jqikROG6J4J7z3S9NDA" target="_blank" rel="noopener">Listen</a>
@@ -483,12 +507,13 @@
       <article class="result-card">
         <p class="ep-num">Start with Episode 1</p>
         <h3>What does it actually mean to be your brother's keeper?</h3>
-        <p>Mason talks about the call toward fatherhood inside this first conversation. A dedicated episode is still on its way.</p>
+        <p>Alec Rouben and Mason Mostajo talk about the call toward fatherhood inside this first conversation. A dedicated episode is still on its way.</p>
         <div class="ep-actions">
           <a class="text-btn" href="https://youtu.be/Z_JD6SOzwwM" target="_blank" rel="noopener">Watch</a>
           <a class="text-btn" href="https://open.spotify.com/episode/5c2jqikROG6J4J7z3S9NDA" target="_blank" rel="noopener">Listen</a>
         </div>
         <p class="next-step">A next step in the circle: <a href="book-a-call.html">Book a Call</a></p>
+        <p class="ask-next">Want this covered next? <a href="#question">Ask Alec Rouben and Mason Mostajo to sit with fatherhood</a>.</p>
       </article>
     </div>
 
@@ -497,12 +522,13 @@
       <article class="result-card">
         <p class="ep-num">Start with Episode 1</p>
         <h3>What does it actually mean to be your brother's keeper?</h3>
-        <p>Alec talks about walking his stepfather home. Grief has a seat in that episode while its own conversation is still being prepared.</p>
+        <p>Alec Rouben and Mason Mostajo sit with grief in that first conversation, including walking a stepfather home. A dedicated episode is still being prepared.</p>
         <div class="ep-actions">
           <a class="text-btn" href="https://youtu.be/Z_JD6SOzwwM" target="_blank" rel="noopener">Watch</a>
           <a class="text-btn" href="https://open.spotify.com/episode/5c2jqikROG6J4J7z3S9NDA" target="_blank" rel="noopener">Listen</a>
         </div>
         <p class="next-step">A next step in the circle: <a href="mens-council.html">Men's Council</a></p>
+        <p class="ask-next">Want this covered next? <a href="#question">Ask Alec Rouben and Mason Mostajo to sit with grief</a>.</p>
       </article>
     </div>
 
@@ -517,6 +543,97 @@
           <a class="text-btn" href="https://open.spotify.com/episode/5c2jqikROG6J4J7z3S9NDA" target="_blank" rel="noopener">Listen</a>
         </div>
         <p class="next-step">A next step in the circle: <a href="mens-work-facilitation-training.html">Men's Work Facilitation Training</a></p>
+        <p class="ask-next">Want this covered next? <a href="#question">Ask Alec Rouben and Mason Mostajo to sit with accountability</a>.</p>
+      </article>
+    </div>
+
+    <div class="topic-panel" data-panel="relationships" hidden>
+      <p class="soon">Episode coming soon. Start here in the meantime.</p>
+      <article class="result-card">
+        <p class="ep-num">Start with Episode 2</p>
+        <h3>Breaking the Cycle of the Mother &amp; Father Wound</h3>
+        <p>Alec Rouben and Mason Mostajo go into the wounds that shape how men love, repair, and stay in relationship. A dedicated conversation on partnership is still on its way.</p>
+        <div class="ep-actions">
+          <a class="text-btn" href="https://www.youtube.com/watch?v=FXAXz1UFZb0" target="_blank" rel="noopener">Watch</a>
+          <a class="text-btn" href="https://open.spotify.com/episode/5Fq2J4A6tB3JP7xG76DBh7" target="_blank" rel="noopener">Listen</a>
+        </div>
+        <p class="next-step">A next step in the circle: <a href="/thewayofweimmersion/">The Way of We</a></p>
+        <p class="ask-next">Want this covered next? <a href="#question">Ask Alec Rouben and Mason Mostajo to sit with relationships and partnership</a>.</p>
+      </article>
+    </div>
+
+    <div class="topic-panel" data-panel="purpose" hidden>
+      <p class="soon">Episode coming soon. Start here in the meantime.</p>
+      <article class="result-card">
+        <p class="ep-num">Start with Episode 1</p>
+        <h3>What does it actually mean to be your brother's keeper?</h3>
+        <p>Alec Rouben and Mason Mostajo open the podcast with men's work, calling, and the direction a man finds when he stops walking alone. A dedicated episode on purpose is still on its way.</p>
+        <div class="ep-actions">
+          <a class="text-btn" href="https://youtu.be/Z_JD6SOzwwM" target="_blank" rel="noopener">Watch</a>
+          <a class="text-btn" href="https://open.spotify.com/episode/5c2jqikROG6J4J7z3S9NDA" target="_blank" rel="noopener">Listen</a>
+        </div>
+        <p class="next-step">A next step in the circle: <a href="book-a-call.html">Book a Call</a></p>
+        <p class="ask-next">Want this covered next? <a href="#question">Ask Alec Rouben and Mason Mostajo to sit with purpose and direction</a>.</p>
+      </article>
+    </div>
+
+    <div class="topic-panel" data-panel="anger" hidden>
+      <p class="soon">Episode coming soon. Start here in the meantime.</p>
+      <article class="result-card">
+        <p class="ep-num">Start with Episode 1</p>
+        <h3>What does it actually mean to be your brother's keeper?</h3>
+        <p>Alec Rouben and Mason Mostajo talk about being called in when heat rises, including the habit of going quiet when things get too hot. A dedicated episode on anger and emotional strength is still on its way.</p>
+        <div class="ep-actions">
+          <a class="text-btn" href="https://youtu.be/Z_JD6SOzwwM" target="_blank" rel="noopener">Watch</a>
+          <a class="text-btn" href="https://open.spotify.com/episode/5c2jqikROG6J4J7z3S9NDA" target="_blank" rel="noopener">Listen</a>
+        </div>
+        <p class="next-step">A next step in the circle: <a href="mens-council.html">Men's Council</a></p>
+        <p class="ask-next">Want this covered next? <a href="#question">Ask Alec Rouben and Mason Mostajo to sit with anger and emotional strength</a>.</p>
+      </article>
+    </div>
+
+    <div class="topic-panel" data-panel="shame" hidden>
+      <p class="soon">Episode coming soon. Start here in the meantime.</p>
+      <article class="result-card">
+        <p class="ep-num">Start with Episode 2</p>
+        <h3>Breaking the Cycle of the Mother &amp; Father Wound</h3>
+        <p>Alec Rouben and Mason Mostajo start with awareness, then the honesty it takes to name what was handed down and repair it. A dedicated episode on shame and honesty is still on its way.</p>
+        <div class="ep-actions">
+          <a class="text-btn" href="https://www.youtube.com/watch?v=FXAXz1UFZb0" target="_blank" rel="noopener">Watch</a>
+          <a class="text-btn" href="https://open.spotify.com/episode/5Fq2J4A6tB3JP7xG76DBh7" target="_blank" rel="noopener">Listen</a>
+        </div>
+        <p class="next-step">A next step in the circle: <a href="mens-council.html">Men's Council</a></p>
+        <p class="ask-next">Want this covered next? <a href="#question">Ask Alec Rouben and Mason Mostajo to sit with shame and honesty</a>.</p>
+      </article>
+    </div>
+
+    <div class="topic-panel" data-panel="leadership" hidden>
+      <p class="soon">Episode coming soon. Start here in the meantime.</p>
+      <article class="result-card">
+        <p class="ep-num">Start with Episode 1</p>
+        <h3>What does it actually mean to be your brother's keeper?</h3>
+        <p>Alec Rouben and Mason Mostajo put integrity at the center of the first episode: being called in by men who can see what you cannot. A dedicated episode on leadership is still on its way.</p>
+        <div class="ep-actions">
+          <a class="text-btn" href="https://youtu.be/Z_JD6SOzwwM" target="_blank" rel="noopener">Watch</a>
+          <a class="text-btn" href="https://open.spotify.com/episode/5c2jqikROG6J4J7z3S9NDA" target="_blank" rel="noopener">Listen</a>
+        </div>
+        <p class="next-step">A next step in the circle: <a href="mens-work-facilitation-training.html">Men's Work Facilitation Training</a></p>
+        <p class="ask-next">Want this covered next? <a href="#question">Ask Alec Rouben and Mason Mostajo to sit with leadership and integrity</a>.</p>
+      </article>
+    </div>
+
+    <div class="topic-panel" data-panel="numbing" hidden>
+      <p class="soon">Episode coming soon. Start here in the meantime.</p>
+      <article class="result-card">
+        <p class="ep-num">Start with Episode 1</p>
+        <h3>What does it actually mean to be your brother's keeper?</h3>
+        <p>Alec Rouben and Mason Mostajo name the cost of checking out, going silent, and staying distracted when life asks for presence. A dedicated episode on numbing is still on its way.</p>
+        <div class="ep-actions">
+          <a class="text-btn" href="https://youtu.be/Z_JD6SOzwwM" target="_blank" rel="noopener">Watch</a>
+          <a class="text-btn" href="https://open.spotify.com/episode/5c2jqikROG6J4J7z3S9NDA" target="_blank" rel="noopener">Listen</a>
+        </div>
+        <p class="next-step">A next step in the circle: <a href="mens-council.html">Men's Council</a></p>
+        <p class="ask-next">Want this covered next? <a href="#question">Ask Alec Rouben and Mason Mostajo to sit with numbing and distraction</a>.</p>
       </article>
     </div>
     <button type="button" class="show-all" id="showAll" hidden>Show every episode</button>
@@ -575,6 +692,7 @@
       <div class="gold-rule"></div>
       <p class="eyebrow">The Roots Archive</p>
       <h2>Newest growth, down to the first root</h2>
+      <p class="archive-schedule">New episodes every Thursday after 10am MST</p>
     </div>
     <ol class="root-list">
       <li>
@@ -696,11 +814,31 @@
 
 <section class="question" id="question">
   <div class="section-inner">
+    <div class="section-head">
+      <div class="gold-rule"></div>
+      <p class="eyebrow">Your Voice at the Fire</p>
+      <h2>What do you want to hear next?</h2>
+      <p>Share a topic or question for Alec Rouben and Mason Mostajo. Name and email are optional. Leave an email only if you want a reply.</p>
+    </div>
     <div class="question-box">
-      <form id="questionForm">
-        <label for="podcastQuestion">Drop a question for the next episode</label>
-        <textarea id="podcastQuestion" name="question" required placeholder="What do you want us to sit with next?"></textarea>
-        <button class="btn btn-gold" type="submit">Send your question</button>
+      <form id="questionForm" action="https://formspree.io/f/mjygnljk" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="BOTR Podcast Topic Request">
+        <div class="field">
+          <label for="podcastQuestion">Topic or question</label>
+          <textarea id="podcastQuestion" name="question" required placeholder="What do you want us to sit with next?"></textarea>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="podcastName">Name <span>(optional)</span></label>
+            <input type="text" id="podcastName" name="name" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="podcastEmail">Email if you want a reply <span>(optional)</span></label>
+            <input type="email" id="podcastEmail" name="email" autocomplete="email">
+          </div>
+        </div>
+        <button class="btn btn-gold" type="submit">Send your request</button>
+        <p class="form-status" id="questionStatus" role="status" hidden></p>
       </form>
       <p class="question-alt">or <a href="https://www.instagram.com/brotherhoodoftheroots/" target="_blank" rel="noopener">DM us on Instagram</a></p>
     </div>
@@ -841,21 +979,28 @@
   var ep1 = document.getElementById('ep1');
   var ep2 = document.getElementById('ep2');
   var archiveFor = {
-    brotherhood: ["ep1"],
-    wound: ["ep2"],
-    fatherhood: ["ep1"],
-    grief: ["ep1"],
-    accountability: ["ep1"]
+    brotherhood: { keep: ["ep1"], start: null },
+    wound: { keep: ["ep2"], start: null },
+    fatherhood: { keep: ["ep1"], start: "ep1" },
+    grief: { keep: ["ep1"], start: "ep1" },
+    accountability: { keep: ["ep1"], start: "ep1" },
+    relationships: { keep: ["ep2"], start: "ep2" },
+    purpose: { keep: ["ep1"], start: "ep1" },
+    anger: { keep: ["ep1"], start: "ep1" },
+    shame: { keep: ["ep2"], start: "ep2" },
+    leadership: { keep: ["ep1"], start: "ep1" },
+    numbing: { keep: ["ep1"], start: "ep1" }
   };
 
   function applyArchive(topic){
     [ep1, ep2].forEach(function(el){ el.classList.remove('is-dim','is-start'); });
     if(!topic) return;
-    var keep = archiveFor[topic];
+    var config = archiveFor[topic];
+    if(!config) return;
     [ep1, ep2].forEach(function(el){
-      if(keep.indexOf(el.getAttribute('data-episode')) === -1) el.classList.add('is-dim');
+      if(config.keep.indexOf(el.getAttribute('data-episode')) === -1) el.classList.add('is-dim');
+      if(config.start && el.getAttribute('data-episode') === config.start) el.classList.add('is-start');
     });
-    if(topic !== 'brotherhood' && topic !== 'wound') ep1.classList.add('is-start');
   }
 
   function showTopic(topic){
@@ -890,11 +1035,53 @@
   });
 
   var form = document.getElementById('questionForm');
+  var questionStatus = document.getElementById('questionStatus');
+  var questionField = document.getElementById('podcastQuestion');
+  var emailField = document.getElementById('podcastEmail');
+  var submitBtn = form.querySelector('button[type="submit"]');
+
+  function showFormStatus(kind, message){
+    questionStatus.hidden = false;
+    questionStatus.className = 'form-status ' + kind;
+    questionStatus.textContent = message;
+    questionStatus.scrollIntoView({behavior: 'smooth', block: 'nearest'});
+  }
+
   form.addEventListener('submit', function(event){
     event.preventDefault();
-    var question = document.getElementById('podcastQuestion').value.trim();
-    if(!question) return;
-    window.location.href = 'mailto:brotherhoodoftheroots@gmail.com?subject=Podcast%20Question&body=' + encodeURIComponent(question);
+    var question = questionField.value.trim();
+    var email = emailField.value.trim();
+    if(!question){
+      showFormStatus('error', 'Please share a topic or question.');
+      questionField.focus();
+      return;
+    }
+    if(email && !emailField.checkValidity()){
+      showFormStatus('error', 'Please enter a valid email, or leave email blank.');
+      emailField.focus();
+      return;
+    }
+    submitBtn.disabled = true;
+    fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    }).then(function(response){
+      if(response.ok){
+        form.reset();
+        showFormStatus('success', 'Thank you. Your topic request is with Alec Rouben and Mason Mostajo.');
+      } else {
+        response.json().then(function(json){
+          showFormStatus('error', (json.errors ? json.errors.map(function(err){ return err.message; }).join(', ') : 'Something went wrong. Please email us directly at brotherhoodoftheroots@gmail.com.'));
+        }).catch(function(){
+          showFormStatus('error', 'Something went wrong. Please email us directly at brotherhoodoftheroots@gmail.com.');
+        });
+      }
+    }).catch(function(){
+      showFormStatus('error', 'Something went wrong. Please email us directly at brotherhoodoftheroots@gmail.com.');
+    }).then(function(){
+      submitBtn.disabled = false;
+    });
   });
 
   var shareBtn = document.getElementById('shareBtn');
