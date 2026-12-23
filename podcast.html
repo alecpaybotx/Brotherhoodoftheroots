@@ -278,6 +278,7 @@
     .question-box .field{margin-bottom:18px}
     .question-box label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--forest);font-weight:500;margin-bottom:8px}
     .question-box label span{letter-spacing:.04em;text-transform:none;font-weight:400;color:#777}
+    .question-box .field-note{margin:8px 0 0;font-size:13px;line-height:1.6;color:#666;font-weight:300}
     .question-box input,.question-box textarea{width:100%;border:1px solid rgba(26,46,26,.16);background:var(--white);padding:13px 14px;font-family:'Jost',sans-serif;font-size:15px;font-weight:300;color:var(--body);line-height:1.6;border-radius:2px}
     .question-box input:focus,.question-box textarea:focus{outline:none;border-color:var(--gold)}
     .question-box textarea{min-height:120px;resize:vertical}
@@ -818,7 +819,7 @@
       <div class="gold-rule"></div>
       <p class="eyebrow">Your Voice at the Fire</p>
       <h2>What do you want to hear next?</h2>
-      <p>Share a topic or question for Alec Rouben and Mason Mostajo. Name is required. Leave an email only if you want a reply.</p>
+      <p>Share a topic or question for Alec Rouben and Mason Mostajo. Name and email are required.</p>
     </div>
     <div class="question-box">
       <form id="questionForm" action="https://formspree.io/f/mjygnljk" method="POST" novalidate>
@@ -833,8 +834,9 @@
             <input type="text" id="podcastName" name="name" autocomplete="name" required aria-required="true">
           </div>
           <div class="field">
-            <label for="podcastEmail">Email if you want a reply <span>(optional)</span></label>
-            <input type="email" id="podcastEmail" name="email" autocomplete="email">
+            <label for="podcastEmail">Email <span>(required)</span></label>
+            <input type="email" id="podcastEmail" name="email" autocomplete="email" required aria-required="true" aria-describedby="podcastEmailNote">
+            <p class="field-note" id="podcastEmailNote">Drop your email so we can send you the episode link the moment we cover your topic, brother. No spam, just the conversation you asked for.</p>
           </div>
         </div>
         <button class="btn btn-gold" type="submit">Send your request</button>
@@ -1063,8 +1065,13 @@
       nameField.focus();
       return;
     }
-    if(email && !emailField.checkValidity()){
-      showFormStatus('error', 'Please enter a valid email, or leave email blank.');
+    if(!email){
+      showFormStatus('error', 'Please enter your email.');
+      emailField.focus();
+      return;
+    }
+    if(!emailField.checkValidity()){
+      showFormStatus('error', 'Please enter a valid email.');
       emailField.focus();
       return;
     }
