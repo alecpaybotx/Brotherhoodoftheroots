@@ -818,7 +818,7 @@
       <div class="gold-rule"></div>
       <p class="eyebrow">Your Voice at the Fire</p>
       <h2>What do you want to hear next?</h2>
-      <p>Share a topic or question for Alec Rouben and Mason Mostajo. Name and email are optional. Leave an email only if you want a reply.</p>
+      <p>Share a topic or question for Alec Rouben and Mason Mostajo. Name is required. Leave an email only if you want a reply.</p>
     </div>
     <div class="question-box">
       <form id="questionForm" action="https://formspree.io/f/mjygnljk" method="POST" novalidate>
@@ -829,8 +829,8 @@
         </div>
         <div class="form-row">
           <div class="field">
-            <label for="podcastName">Name <span>(optional)</span></label>
-            <input type="text" id="podcastName" name="name" autocomplete="name">
+            <label for="podcastName">Name <span>(required)</span></label>
+            <input type="text" id="podcastName" name="name" autocomplete="name" required aria-required="true">
           </div>
           <div class="field">
             <label for="podcastEmail">Email if you want a reply <span>(optional)</span></label>
@@ -1037,6 +1037,7 @@
   var form = document.getElementById('questionForm');
   var questionStatus = document.getElementById('questionStatus');
   var questionField = document.getElementById('podcastQuestion');
+  var nameField = document.getElementById('podcastName');
   var emailField = document.getElementById('podcastEmail');
   var submitBtn = form.querySelector('button[type="submit"]');
 
@@ -1050,10 +1051,16 @@
   form.addEventListener('submit', function(event){
     event.preventDefault();
     var question = questionField.value.trim();
+    var name = nameField.value.trim();
     var email = emailField.value.trim();
     if(!question){
       showFormStatus('error', 'Please share a topic or question.');
       questionField.focus();
+      return;
+    }
+    if(!name){
+      showFormStatus('error', 'Please enter your name.');
+      nameField.focus();
       return;
     }
     if(email && !emailField.checkValidity()){
