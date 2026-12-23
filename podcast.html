@@ -196,8 +196,8 @@
     .player-kicker span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
     .player-shell h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(28px,3vw,40px);color:var(--forest);line-height:1.2;margin-bottom:8px}
     .player-meta{font-size:13px;color:#777;margin-bottom:10px}
-    .release-note{display:inline-block;margin:0 0 22px;padding:8px 12px;background:var(--cream);border-left:3px solid var(--gold);font-size:13px;letter-spacing:.04em;color:var(--forest)}
-    .section-head .archive-schedule{margin-top:12px;font-size:14px;color:var(--forest);letter-spacing:.04em}
+    .release-note{display:block;width:fit-content;max-width:100%;margin:0 0 22px;padding:8px 12px;background:var(--cream);border-left:3px solid var(--gold);font-size:13px;letter-spacing:.04em;color:var(--forest)}
+    .section-head .archive-schedule{display:inline-block;margin:16px auto 0;padding:8px 12px;background:var(--cream);border-left:3px solid var(--gold);font-size:14px;color:var(--forest);letter-spacing:.04em}
     .mode-switch{display:inline-flex;border:1px solid rgba(26,46,26,.16);margin-bottom:18px}
     .mode-switch button{appearance:none;background:transparent;border:none;font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:12px 18px;cursor:pointer;color:var(--forest)}
     .mode-switch button[aria-selected="true"]{background:var(--forest);color:var(--cream)}
@@ -821,7 +821,7 @@
       <p>Share a topic or question for Alec Rouben and Mason Mostajo. Name and email are optional. Leave an email only if you want a reply.</p>
     </div>
     <div class="question-box">
-      <form id="questionForm" action="https://formspree.io/f/mjygnljk" method="POST">
+      <form id="questionForm" action="https://formspree.io/f/mjygnljk" method="POST" novalidate>
         <input type="hidden" name="_subject" value="BOTR Podcast Topic Request">
         <div class="field">
           <label for="podcastQuestion">Topic or question</label>
