@@ -138,7 +138,19 @@
     .page-body a.series-link:hover{color:var(--gold)}
     .who-photo{width:100%;height:auto;aspect-ratio:1600/1066;object-fit:cover;display:block;border-radius:4px;box-shadow:0 12px 32px rgba(0,0,0,.18);margin:8px 0 36px}
 
-  </style>
+  
+    section.refund-policy{background:var(--light);padding:72px 48px;scroll-margin-top:88px}
+    .refund-policy-inner{max-width:780px;margin:0 auto}
+    .refund-policy h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,4vw,40px);font-weight:400;color:var(--forest);margin:0 0 18px;line-height:1.2;text-align:center}
+    .refund-policy-rule{width:48px;height:2px;background:var(--gold);margin:0 auto 28px}
+    .refund-policy p{font-size:15px;color:#555;line-height:1.9;margin:0 0 18px}
+    .refund-policy p:last-child{margin-bottom:0}
+    .refund-policy a{color:var(--sage);font-weight:500;text-decoration:none}
+    .refund-policy a:hover{color:var(--gold)}
+    @media(max-width:768px){
+      section.refund-policy{padding:56px 24px}
+    }
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -569,7 +581,7 @@
     <h2>Who this is for</h2>
     <p>Men who are ready to take responsibility, deepen their integrity, and put their growth into practice within brotherhood.</p>
     <picture><source srcset="images/PHOTO-2026-09-30-11-35-18.webp" type="image/webp"><img class="who-photo" src="images/PHOTO-2026-09-30-11-35-18.jpg" alt="Men gathered in a wood hall for council, one resting a hand on another's shoulder" width="1600" height="1066" loading="lazy"/></picture>
-    <p class="sales-note">Each date above opens that month’s ticket on Actualize. All sales final; credit toward a future event. <a href="refund-policy.html">Refund policy</a></p>
+    <p class="sales-note">Each date above opens that month’s ticket on Actualize. All sales final; credit toward a future event. <a href="#refund-policy">Refund policy</a></p>
   </div>
 </section>
 
@@ -582,6 +594,17 @@
   </div>
   <p class="call-note">A free 15-minute call with Brotherhood of the Roots.</p>
 </section>
+<section class="refund-policy" id="refund-policy">
+  <div class="refund-policy-inner">
+    <h2>Refund Policy</h2>
+    <div class="refund-policy-rule"></div>
+    <p>Three hour events: We do not offer refunds for any event within three weeks of its live date.</p>
+    <p>Multi day events: We do not offer refunds.</p>
+    <p>Can't make it? If you are unable to attend an event after purchase, you will receive a credit with Brotherhood of the Roots toward any future event.</p>
+    <p>To claim your credit, email <a href="mailto:brotherhoodoftheroots@gmail.com">brotherhoodoftheroots@gmail.com</a> with a short explanation of your situation, along with any receipts or screenshots of your purchase.</p>
+  </div>
+</section>
+
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
@@ -596,7 +619,7 @@
         <li><a href="leaders.html">Leaders</a></li>
         <li><a href="index.html#programs">Programs</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="refund-policy.html">Refund Policy</a></li>
+        <li><a href="#refund-policy">Refund Policy</a></li>
         <li><a href="index.html#testimonials">Success Stories</a></li>
       </ul>
     </div>
