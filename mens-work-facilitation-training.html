@@ -54,6 +54,13 @@
     .btn-outline{border:1px solid rgba(244,240,230,.5);color:var(--cream)}
     .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
     .cta-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px}
+    .pay-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px}
+    .btn-paypal{background:transparent;color:var(--forest);border:1.5px solid var(--gold)}
+    .btn-paypal:hover{background:var(--gold);color:var(--forest)}
+    .paypal-note{max-width:34em;margin:12px auto 0;font-size:12px;font-weight:300;line-height:1.6;letter-spacing:.02em;color:#555;text-wrap:balance}
+    .join-strip .btn-paypal{color:var(--cream);border-color:rgba(244,240,230,.5)}
+    .join-strip .btn-paypal:hover{background:transparent;border-color:var(--gold);color:var(--gold)}
+    .join-strip .paypal-note{color:rgba(244,240,230,.78)}
     .call-note{font-size:13px;font-weight:300;line-height:1.6;letter-spacing:.02em;margin:16px auto 0;max-width:34em;color:#555}
     .join-strip .call-note{color:rgba(244,240,230,.78)}
     .gold-rule{width:48px;height:2px;background:var(--gold);margin:0 0 22px 0}
@@ -212,7 +219,7 @@
     .join-strip .sales-note{color:rgba(244,240,230,.82)}
     .join-strip .sales-note a{color:var(--gold)}
     .join-strip .sales-note a:hover{color:var(--cream)}
-    @media(max-width:768px){.register-strip{padding:64px 24px}.register-details{gap:24px}.register-details li{flex-basis:100%;max-width:100%}.register-details li strong{white-space:normal}}
+    @media(max-width:768px){.register-strip{padding:64px 24px}.register-details{gap:24px}.register-details li{flex-basis:100%;max-width:100%}.register-details li strong{white-space:normal}.pay-actions{flex-direction:column;width:100%}.btn-paypal{letter-spacing:.08em;padding:14px 20px;max-width:100%;text-align:center}.paypal-note{padding:0 4px}}
 
     .develop-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px}
     .develop-card{background:rgba(255,255,255,.04);border-top:3px solid var(--gold);padding:26px 22px}
@@ -497,7 +504,11 @@
     </ul>
     <p class="gather-note">Friday, Saturday, and Sunday, February 26&ndash;28, 2027, 9:00 AM to 3:00 PM Mountain Time each day in Sedalia, CO. The exact location is shared in the welcome email after registration. Beds and blankets are provided; bring a pillow if you prefer. No Wi-Fi is available; special circumstances may be arranged.</p>
   </div>
-  <a href="https://square.link/u/ZxTUA38l" target="_blank" class="btn btn-gold">Register and Pay</a>
+  <div class="pay-actions">
+    <a href="https://square.link/u/ZxTUA38l" target="_blank" class="btn btn-gold">Register and Pay</a>
+    <a href="https://www.paypal.com/ncp/payment/4YS6B78MMLKG2" target="_blank" rel="noopener" class="btn btn-paypal">Pay over time with PayPal</a>
+  </div>
+  <p class="paypal-note">Pay in 4 or monthly with PayPal Pay Later. Discount codes apply on the main checkout only.</p>
   <p class="pay-note">Payment plans available. At checkout, choose Apple&nbsp;Pay and select Klarna to split your payment over time.</p>
   <p class="sales-note">All sales final; credit toward a future event. <a href="refund-policy.html">Refund policy</a></p>
   <p class="call-note">Questions before you register? Book a free 15-minute call with Brotherhood of the Roots.</p>
@@ -534,8 +545,12 @@
 <section class="join-strip">
   <div class="gold-rule-center"></div>
   <h2>Ready to begin?</h2>
-  <div class="cta-actions">
+  <div class="pay-actions">
     <a href="https://square.link/u/ZxTUA38l" target="_blank" class="btn btn-gold">Register and Pay</a>
+    <a href="https://www.paypal.com/ncp/payment/4YS6B78MMLKG2" target="_blank" rel="noopener" class="btn btn-paypal">Pay over time with PayPal</a>
+  </div>
+  <p class="paypal-note">Pay in 4 or monthly with PayPal Pay Later. Discount codes apply on the main checkout only.</p>
+  <div class="cta-actions" style="margin-top:18px">
     <a href="join.html" class="btn btn-dark">Get in Touch</a>
     <a href="book-a-call.html" class="btn btn-outline">Book a Call</a>
   </div>
