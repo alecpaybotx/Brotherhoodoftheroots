@@ -275,7 +275,19 @@
       .hero-sub{max-width:none}
     }
 
-  </style>
+  
+    section.refund-policy{background:var(--light);padding:72px 48px;scroll-margin-top:88px}
+    .refund-policy-inner{max-width:780px;margin:0 auto}
+    .refund-policy h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,4vw,40px);font-weight:400;color:var(--forest);margin:0 0 18px;line-height:1.2;text-align:center}
+    .refund-policy-rule{width:48px;height:2px;background:var(--gold);margin:0 auto 28px}
+    .refund-policy p{font-size:15px;color:#555;line-height:1.9;margin:0 0 18px}
+    .refund-policy p:last-child{margin-bottom:0}
+    .refund-policy a{color:var(--sage);font-weight:500;text-decoration:none}
+    .refund-policy a:hover{color:var(--gold)}
+    @media(max-width:768px){
+      section.refund-policy{padding:56px 24px}
+    }
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -502,7 +514,7 @@
     </div>
     <p class="paypal-note"><strong>Discount codes can't be used with PayPal, so use the main checkout for any code.</strong> With PayPal Pay Later you can pay at your own pace, including Pay in 4 interest free or 6 months special financing for eligible buyers. Have a code and still want to pay over time? Choose Afterpay at the main checkout.</p>
     <p class="pay-note">Payment plans available. At checkout, choose Apple&nbsp;Pay and select Klarna to split your payment over time.</p>
-    <p class="sales-note">All sales final; credit toward a future event. <a href="/refund-policy.html">Refund policy</a></p>
+    <p class="sales-note">All sales final; credit toward a future event. <a href="#refund-policy">Refund policy</a></p>
     <p style="margin-top:18px;font-size:13px;font-weight:400;color:rgba(244,240,230,.82)">Opens in a new tab to complete your purchase.</p>
     <p class="call-note">Questions before you buy a ticket? Book a free 15-minute call with Brotherhood of the Roots.</p>
     <a href="/book-a-call.html" class="btn btn-outline" style="margin-top:16px">Book a Call</a>
@@ -614,7 +626,7 @@
       </div>
       <p class="paypal-note"><strong>Discount codes can't be used with PayPal, so use the main checkout for any code.</strong> With PayPal Pay Later you can pay at your own pace, including Pay in 4 interest free or 6 months special financing for eligible buyers. Have a code and still want to pay over time? Choose Afterpay at the main checkout.</p>
       <p class="pay-note">Payment plans available. At checkout, choose Apple&nbsp;Pay and select Klarna to split your payment over time.</p>
-      <p class="sales-note">All sales final; credit toward a future event. <a href="/refund-policy.html">Refund policy</a></p>
+      <p class="sales-note">All sales final; credit toward a future event. <a href="#refund-policy">Refund policy</a></p>
       <p class="call-note">Questions before you buy a ticket? Book a free 15-minute call with Brotherhood of the Roots.</p>
       <a href="/book-a-call.html" class="btn btn-dark" style="margin-top:16px">Book a Call</a>
     </div>
@@ -647,7 +659,7 @@
       </details>
       <details>
         <summary>What payment options are available?</summary>
-        <p>Payment plans are available. At checkout, choose Apple Pay and select Klarna to split your payment over time. <a href="https://square.link/u/MD7L71Zy" target="_blank">Open the checkout</a>. It opens in a new tab. All sales final; credit toward a future event. <a href="/refund-policy.html">Refund policy</a>.</p>
+        <p>Payment plans are available. At checkout, choose Apple Pay and select Klarna to split your payment over time. <a href="https://square.link/u/MD7L71Zy" target="_blank">Open the checkout</a>. It opens in a new tab. All sales final; credit toward a future event. <a href="#refund-policy">Refund policy</a>.</p>
       </details>
     </div>
   </div>
@@ -665,7 +677,7 @@
   <p class="paypal-note"><strong>Discount codes can't be used with PayPal, so use the main checkout for any code.</strong> With PayPal Pay Later you can pay at your own pace, including Pay in 4 interest free or 6 months special financing for eligible buyers. Have a code and still want to pay over time? Choose Afterpay at the main checkout.</p>
   <a href="/book-a-call.html" class="btn btn-outline" style="margin-top:18px">Book a Call</a>
   <p class="call-note">A free 15-minute call with Brotherhood of the Roots.</p>
-  <p class="sales-note">All sales final; credit toward a future event. <a href="/refund-policy.html">Refund policy</a></p>
+  <p class="sales-note">All sales final; credit toward a future event. <a href="#refund-policy">Refund policy</a></p>
 </section>
 
 <section class="register-strip councils-strip section-anchor" id="councils">
@@ -688,6 +700,17 @@
     </div>
   </article>
 </section>
+<section class="refund-policy" id="refund-policy">
+  <div class="refund-policy-inner">
+    <h2>Refund Policy</h2>
+    <div class="refund-policy-rule"></div>
+    <p>Three hour events: We do not offer refunds for any event within three weeks of its live date.</p>
+    <p>Multi day events: We do not offer refunds.</p>
+    <p>Can't make it? If you are unable to attend an event after purchase, you will receive a credit with Brotherhood of the Roots toward any future event.</p>
+    <p>To claim your credit, email <a href="mailto:brotherhoodoftheroots@gmail.com">brotherhoodoftheroots@gmail.com</a> with a short explanation of your situation, along with any receipts or screenshots of your purchase.</p>
+  </div>
+</section>
+
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
@@ -702,7 +725,7 @@
         <li><a href="/leaders.html">Leaders</a></li>
         <li><a href="/index.html#programs">Programs</a></li>
         <li><a href="/contact.html">Contact</a></li>
-        <li><a href="/refund-policy.html">Refund Policy</a></li>
+        <li><a href="#refund-policy">Refund Policy</a></li>
         <li><a href="/index.html#testimonials">Success Stories</a></li>
       </ul>
     </div>
